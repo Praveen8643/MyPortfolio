@@ -1,0 +1,199 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+import { Code, BarChart3, Cloud, TrendingUp, Zap, Award } from 'lucide-react';
+
+const Skills: React.FC = () => {
+  const skillCategories = [
+    {
+      title: 'Programming & Data Tools',
+      icon: Code,
+      color: 'from-blue-500 to-cyan-500',
+      skills: [
+        { name: 'Python', level: 90, icon: Code },
+        { name: 'SQL', level: 95, icon: Code },
+        { name: 'R', level: 80, icon: TrendingUp },
+        { name: 'JavaScript', level: 75, icon: Code },
+        { name: 'Java', level: 70, icon: Code },
+      ]
+    },
+    {
+      title: 'Visualization & BI',
+      icon: BarChart3,
+      color: 'from-purple-500 to-pink-500',
+      skills: [
+        { name: 'Tableau', level: 95, icon: BarChart3 },
+        { name: 'Power BI', level: 85, icon: BarChart3 },
+        { name: 'Salesforce Lightning', level: 90, icon: BarChart3 },
+        { name: 'Excel', level: 95, icon: BarChart3 },
+      ]
+    },
+    {
+      title: 'Cloud & Databases',
+      icon: Cloud,
+      color: 'from-green-500 to-teal-500',
+      skills: [
+        { name: 'AWS (S3, RDS, Lambda)', level: 85, icon: Cloud },
+        { name: 'Snowflake', level: 90, icon: Cloud },
+        { name: 'MySQL', level: 90, icon: Cloud },
+        { name: 'PostgreSQL', level: 85, icon: Cloud },
+      ]
+    },
+    {
+      title: 'ML & Analytics',
+      icon: TrendingUp,
+      color: 'from-orange-500 to-red-500',
+      skills: [
+        { name: 'Regression Analysis', level: 90, icon: TrendingUp },
+        { name: 'Time Series', level: 85, icon: TrendingUp },
+        { name: 'Clustering', level: 80, icon: TrendingUp },
+        { name: 'Classification', level: 85, icon: TrendingUp },
+        { name: 'Forecasting', level: 80, icon: TrendingUp },
+      ]
+    },
+    {
+      title: 'Automation & CRM',
+      icon: Zap,
+      color: 'from-yellow-500 to-orange-500',
+      skills: [
+        { name: 'Apex', level: 85, icon: Code },
+        { name: 'Salesforce Flows', level: 90, icon: Zap },
+        { name: 'Data Pipelines', level: 85, icon: Zap },
+        { name: 'Reporting Automation', level: 90, icon: Zap },
+      ]
+    }
+  ];
+
+  const certifications = [
+    { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services' },
+    { name: 'SQL for Data Analysis', issuer: 'Udemy' },
+  ];
+
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1
+      }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.6 }
+    }
+  };
+
+  return (
+    <section id="skills" className="py-20 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.3 }}
+          variants={containerVariants}
+          className="text-center mb-16"
+        >
+          <motion.h2
+            variants={itemVariants}
+            className="text-4xl md:text-5xl font-bold gradient-text mb-6"
+          >
+            Skills & Expertise
+          </motion.h2>
+          <motion.p
+            variants={itemVariants}
+            className="text-xl text-slate-300 max-w-3xl mx-auto"
+          >
+            A comprehensive toolkit for modern data analytics and business intelligence
+          </motion.p>
+        </motion.div>
+
+        {/* Skills Grid */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+          variants={containerVariants}
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
+        >
+          {skillCategories.map((category, categoryIndex) => {
+            const Icon = category.icon;
+            return (
+              <motion.div
+                key={category.title}
+                variants={itemVariants}
+                whileHover={{ scale: 1.02, y: -5 }}
+                className="glass p-6 rounded-xl group hover:neon-glow transition-all duration-300"
+              >
+                <div className="flex items-center mb-4">
+                  <div className={`p-3 rounded-lg bg-gradient-to-r ${category.color} mr-4`}>
+                    <Icon size={24} className="text-white" />
+                  </div>
+                  <h3 className="text-xl font-semibold text-white">{category.title}</h3>
+                </div>
+                
+                <div className="space-y-3">
+                  {category.skills.map((skill, skillIndex) => {
+                    const SkillIcon = skill.icon;
+                    return (
+                      <div key={skill.name} className="space-y-2">
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center space-x-2">
+                            <SkillIcon size={16} className="text-slate-400" />
+                            <span className="text-slate-300 text-sm">{skill.name}</span>
+                          </div>
+                          <span className="text-slate-400 text-sm">{skill.level}%</span>
+                        </div>
+                        <div className="w-full bg-slate-700 rounded-full h-2">
+                          <motion.div
+                            initial={{ width: 0 }}
+                            whileInView={{ width: `${skill.level}%` }}
+                            viewport={{ once: true }}
+                            transition={{ duration: 1, delay: skillIndex * 0.1 }}
+                            className={`h-2 rounded-full bg-gradient-to-r ${category.color}`}
+                          />
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </motion.div>
+            );
+          })}
+        </motion.div>
+
+        {/* Certifications */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
+          className="text-center"
+        >
+          <h3 className="text-2xl font-semibold text-white mb-8">Certifications</h3>
+          <div className="flex flex-col md:flex-row justify-center gap-6">
+            {certifications.map((cert, index) => (
+              <motion.div
+                key={cert.name}
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.2 }}
+                whileHover={{ scale: 1.05 }}
+                className="glass p-6 rounded-xl text-center group hover:neon-glow transition-all duration-300"
+              >
+                <div className="text-lg font-semibold text-white mb-2">{cert.name}</div>
+                <div className="text-sm text-slate-400">{cert.issuer}</div>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
+export default Skills;
