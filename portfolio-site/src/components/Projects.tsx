@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Github, Eye, Code, BarChart3, Zap } from 'lucide-react';
+import { ExternalLink, Github, Eye, BarChart3, Zap } from 'lucide-react';
 
 const Projects: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState(0);

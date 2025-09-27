@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code, BarChart3, Cloud, TrendingUp, Zap, Award } from 'lucide-react';
+import { Code, BarChart3, Cloud, TrendingUp, Zap } from 'lucide-react';
 
 const Skills: React.FC = () => {
   const skillCategories = [
@@ -119,7 +119,7 @@ const Skills: React.FC = () => {
           variants={containerVariants}
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
         >
-          {skillCategories.map((category, categoryIndex) => {
+          {skillCategories.map((category) => {
             const Icon = category.icon;
             return (
               <motion.div

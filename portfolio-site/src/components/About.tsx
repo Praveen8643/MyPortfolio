@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Award, BarChart3, TrendingUp, Zap } from 'lucide-react';
+import { BarChart3, TrendingUp, Zap, Award } from 'lucide-react';
 import { STATS } from '../constants';
 
 const About: React.FC = () => {
