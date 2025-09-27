@@ -16,7 +16,8 @@ const Experience: React.FC = () => {
         'Improved Salesforce–Tableau integration for performance tracking',
         'Built 12+ reports uncovering 53% incomplete records',
         'Automated alerts with Apex/Flows, cutting oversight by 40%',
-        'Enhanced data quality and reporting accuracy across departments'
+        'Enhanced data quality and reporting accuracy across departments',
+        'Active participant in Salesforce conferences and professional development'
       ],
       technologies: ['Salesforce', 'Tableau', 'Apex', 'SOQL', 'Data Integration']
     },
