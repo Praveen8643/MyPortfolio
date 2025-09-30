@@ -15,8 +15,8 @@ export const useMagneticHover = (options: MagneticHoverOptions = {}) => {
     enabled = true
   } = options;
 
-  const elementRef = useRef<HTMLElement>(null);
-  const animationRef = useRef<number>();
+  const elementRef = useRef<HTMLElement | null>(null);
+  const animationRef = useRef<number | undefined>(undefined);
 
   useEffect(() => {
     if (!enabled || !elementRef.current) return;
