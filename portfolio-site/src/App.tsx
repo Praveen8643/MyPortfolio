@@ -9,6 +9,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import FloatingParticles from './components/FloatingParticles';
 import CursorTrail from './components/CursorTrail';
+import RamBot from './components/RamBot';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <RamBot />
     </div>
   );
 }
