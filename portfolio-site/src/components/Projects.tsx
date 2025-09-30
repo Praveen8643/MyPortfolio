@@ -1,9 +1,17 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Github, Eye, BarChart3, Zap } from 'lucide-react';
+import { useMagneticHover } from '../hooks/useMagneticHover';
 
 const Projects: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState(0);
+  
+  // Magnetic hover refs for project selector buttons
+  const magneticRef1 = useMagneticHover({ strength: 0.2, range: 40 });
+  const magneticRef2 = useMagneticHover({ strength: 0.2, range: 40 });
+  const magneticRef3 = useMagneticHover({ strength: 0.2, range: 40 });
+  
+  const magneticRefs = [magneticRef1, magneticRef2, magneticRef3];
 
   const projects = [
     {
@@ -97,6 +105,7 @@ const Projects: React.FC = () => {
             return (
               <motion.button
                 key={project.title}
+                ref={magneticRefs[index] as React.RefObject<HTMLButtonElement>}
                 onClick={() => setSelectedProject(index)}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
@@ -121,7 +130,7 @@ const Projects: React.FC = () => {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -50 }}
             transition={{ duration: 0.5 }}
-            className="glass rounded-2xl overflow-hidden"
+            className="glass rounded-2xl overflow-hidden group"
           >
             <div className="grid lg:grid-cols-2 gap-8 p-8">
               {/* Project Image */}
@@ -222,9 +231,9 @@ const Projects: React.FC = () => {
                       rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className="flex items-center space-x-2 bg-gradient-to-r from-cyan-500 to-teal-500 text-white px-6 py-3 rounded-full font-medium hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300"
+                      className="flex items-center space-x-2 bg-gradient-to-r from-cyan-500 to-teal-500 text-white px-6 py-3 rounded-full font-medium hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300 group/btn"
                     >
-                      <ExternalLink size={20} />
+                      <ExternalLink size={20} className="group-hover/btn:rotate-12 transition-transform duration-300" />
                       <span>View Live</span>
                     </motion.a>
                   )}
@@ -235,9 +244,9 @@ const Projects: React.FC = () => {
                       rel="noopener noreferrer"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      className="flex items-center space-x-2 glass border border-slate-600 text-slate-300 px-6 py-3 rounded-full font-medium hover:text-white hover:border-slate-500 transition-all duration-300"
+                      className="flex items-center space-x-2 glass border border-slate-600 text-slate-300 px-6 py-3 rounded-full font-medium hover:text-white hover:border-slate-500 transition-all duration-300 group/btn"
                     >
-                      <Github size={20} />
+                      <Github size={20} className="group-hover/btn:rotate-12 transition-transform duration-300" />
                       <span>Source Code</span>
                     </motion.a>
                   )}

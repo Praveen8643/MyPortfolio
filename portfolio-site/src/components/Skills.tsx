@@ -1,8 +1,18 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Code, BarChart3, Cloud, TrendingUp, Zap } from 'lucide-react';
+import { useMagneticHover } from '../hooks/useMagneticHover';
 
 const Skills: React.FC = () => {
+  // Magnetic hover refs for skill category cards
+  const skillMagneticRefs = [
+    useMagneticHover({ strength: 0.25, range: 60 }),
+    useMagneticHover({ strength: 0.25, range: 60 }),
+    useMagneticHover({ strength: 0.25, range: 60 }),
+    useMagneticHover({ strength: 0.25, range: 60 }),
+    useMagneticHover({ strength: 0.25, range: 60 })
+  ];
+
   const skillCategories = [
     {
       title: 'Programming & Data Tools',
@@ -119,41 +129,45 @@ const Skills: React.FC = () => {
           variants={containerVariants}
           className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16"
         >
-          {skillCategories.map((category) => {
+          {skillCategories.map((category, index) => {
             const Icon = category.icon;
             return (
               <motion.div
                 key={category.title}
+                ref={skillMagneticRefs[index] as React.RefObject<HTMLDivElement>}
                 variants={itemVariants}
                 whileHover={{ scale: 1.02, y: -5 }}
-                className="glass p-6 rounded-xl group hover:neon-glow transition-all duration-300"
+                className="glass p-6 rounded-xl group hover:neon-glow transition-all duration-300 relative overflow-hidden"
               >
-                <div className="flex items-center mb-4">
-                  <div className={`p-3 rounded-lg bg-gradient-to-r ${category.color} mr-4`}>
-                    <Icon size={24} className="text-white" />
+                {/* Animated background gradient */}
+                <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
+                
+                <div className="flex items-center mb-4 relative z-10">
+                  <div className={`p-3 rounded-lg bg-gradient-to-r ${category.color} mr-4 group-hover:scale-110 transition-transform duration-300`}>
+                    <Icon size={24} className="text-white group-hover:rotate-12 transition-transform duration-300" />
                   </div>
-                  <h3 className="text-xl font-semibold text-white">{category.title}</h3>
+                  <h3 className="text-xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">{category.title}</h3>
                 </div>
                 
-                <div className="space-y-3">
+                <div className="space-y-3 relative z-10">
                   {category.skills.map((skill, skillIndex) => {
                     const SkillIcon = skill.icon;
                     return (
-                      <div key={skill.name} className="space-y-2">
+                      <div key={skill.name} className="space-y-2 group/skill">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-2">
-                            <SkillIcon size={16} className="text-slate-400" />
-                            <span className="text-slate-300 text-sm">{skill.name}</span>
+                            <SkillIcon size={16} className="text-slate-400 group-hover/skill:text-cyan-400 transition-colors duration-300" />
+                            <span className="text-slate-300 text-sm group-hover/skill:text-white transition-colors duration-300">{skill.name}</span>
                           </div>
-                          <span className="text-slate-400 text-sm">{skill.level}%</span>
+                          <span className="text-slate-400 text-sm group-hover/skill:text-cyan-400 transition-colors duration-300">{skill.level}%</span>
                         </div>
-                        <div className="w-full bg-slate-700 rounded-full h-2">
+                        <div className="w-full bg-slate-700 rounded-full h-2 overflow-hidden">
                           <motion.div
                             initial={{ width: 0 }}
                             whileInView={{ width: `${skill.level}%` }}
                             viewport={{ once: true }}
                             transition={{ duration: 1, delay: skillIndex * 0.1 }}
-                            className={`h-2 rounded-full bg-gradient-to-r ${category.color}`}
+                            className={`h-2 rounded-full bg-gradient-to-r ${category.color} group-hover/skill:shadow-lg group-hover/skill:shadow-cyan-500/30 transition-all duration-300`}
                           />
                         </div>
                       </div>

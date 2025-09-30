@@ -56,30 +56,6 @@ const About: React.FC = () => {
             transition={{ duration: 0.8 }}
             className="space-y-6"
           >
-            {/* Professional Conference Photo */}
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="mb-8"
-            >
-              <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-2xl blur-lg scale-105 group-hover:scale-110 transition-transform duration-500"></div>
-                <motion.img
-                  src="/images/Salesforce-conference potriat.jpg"
-                  alt="Swamy Sitha Ram Vanapalli at Salesforce Conference"
-                  className="relative w-full h-64 object-cover rounded-2xl shadow-2xl border border-purple-500/30 group-hover:border-purple-400/50 transition-all duration-500 conference-photo"
-                  whileHover={{ scale: 1.02 }}
-                  transition={{ duration: 0.3 }}
-                />
-                <div className="absolute inset-0 rounded-2xl bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-                <div className="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <p className="text-sm font-medium">Salesforce Conference</p>
-                  <p className="text-xs text-slate-300">Professional Development & Networking</p>
-                </div>
-              </div>
-            </motion.div>
             <div className="space-y-4">
               <h3 className="text-2xl font-semibold text-white">
                 Data-Driven Problem Solver

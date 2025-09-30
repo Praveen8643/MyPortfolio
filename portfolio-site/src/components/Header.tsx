@@ -2,10 +2,20 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Github, Linkedin, Mail } from 'lucide-react';
 import { NAV_ITEMS } from '../constants';
+import { useMagneticHover } from '../hooks/useMagneticHover';
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  
+  // Magnetic hover refs for navigation items
+  const navMagneticRefs = NAV_ITEMS.map(() => useMagneticHover({ strength: 0.15, range: 30 }));
+  const logoMagneticRef = useMagneticHover({ strength: 0.1, range: 25 });
+  const socialMagneticRefs = [
+    useMagneticHover({ strength: 0.2, range: 35 }),
+    useMagneticHover({ strength: 0.2, range: 35 }),
+    useMagneticHover({ strength: 0.2, range: 35 })
+  ];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -35,6 +45,7 @@ const Header: React.FC = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <motion.div
+            ref={logoMagneticRef as React.RefObject<HTMLDivElement>}
             whileHover={{ scale: 1.05 }}
             className="flex-shrink-0"
           >
@@ -45,15 +56,17 @@ const Header: React.FC = () => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8">
-            {NAV_ITEMS.map((item) => (
+            {NAV_ITEMS.map((item, index) => (
               <motion.button
                 key={item.name}
+                ref={navMagneticRefs[index] as React.RefObject<HTMLButtonElement>}
                 onClick={() => scrollToSection(item.href)}
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
-                className="text-slate-300 hover:text-white transition-colors duration-200 font-medium"
+                className="text-slate-300 hover:text-white transition-colors duration-200 font-medium relative group"
               >
                 {item.name}
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-cyan-500 to-teal-500 group-hover:w-full transition-all duration-300"></span>
               </motion.button>
             ))}
           </nav>
@@ -61,29 +74,32 @@ const Header: React.FC = () => {
           {/* Social Links */}
           <div className="hidden md:flex items-center space-x-4">
             <motion.a
+              ref={socialMagneticRefs[0] as React.RefObject<HTMLAnchorElement>}
               href="https://github.com/RamVanapalli"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.2, rotate: 5 }}
-              className="text-slate-400 hover:text-white transition-colors duration-200"
+              className="text-slate-400 hover:text-white transition-colors duration-200 group"
             >
-              <Github size={20} />
+              <Github size={20} className="group-hover:drop-shadow-lg group-hover:drop-shadow-cyan-500/50 transition-all duration-300" />
             </motion.a>
             <motion.a
+              ref={socialMagneticRefs[1] as React.RefObject<HTMLAnchorElement>}
               href="https://linkedin.com/in/ramvanapalli"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.2, rotate: -5 }}
-              className="text-slate-400 hover:text-white transition-colors duration-200"
+              className="text-slate-400 hover:text-white transition-colors duration-200 group"
             >
-              <Linkedin size={20} />
+              <Linkedin size={20} className="group-hover:drop-shadow-lg group-hover:drop-shadow-cyan-500/50 transition-all duration-300" />
             </motion.a>
             <motion.a
+              ref={socialMagneticRefs[2] as React.RefObject<HTMLAnchorElement>}
               href="mailto:swamysitharam.vanapalli@snhu.edu"
               whileHover={{ scale: 1.2 }}
-              className="text-slate-400 hover:text-white transition-colors duration-200"
+              className="text-slate-400 hover:text-white transition-colors duration-200 group"
             >
-              <Mail size={20} />
+              <Mail size={20} className="group-hover:drop-shadow-lg group-hover:drop-shadow-cyan-500/50 transition-all duration-300" />
             </motion.a>
           </div>
 
