@@ -15,9 +15,9 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
-      title: 'Alchemy Visual Editor',
-      description: 'Architected a 2D/3D hybrid design editor with real-time collaboration (Y.js + WebSockets). Built snapping guides, animation system, and export engine (PNG/PDF, 300 DPI). Comparable to Illustrator/Figma-level design tools.',
-      longDescription: 'A comprehensive design tool that combines 2D and 3D editing capabilities with real-time collaboration features. The project includes advanced features like intelligent snapping guides, a robust animation system, and high-quality export capabilities. Built with modern web technologies to deliver a professional design experience.',
+      title: 'Alchemy Editor: Full-Stack 60FPS Rendering & 50+ Concurrent User Support',
+      description:  'The client lacked a high-performance, collaborative design platform with real-time editing and professional-grade features (like print-ready export and keyframe animation) needed to scale creative production across multiple teams.',
+      longDescription:'Architected a 2D/3D hybrid design editor with real-time collaboration (Y.js + WebSockets). Built snapping guides, animation system, and export engine (PNG/PDF, 300 DPI). Comparable to Illustrator/Figma-level design tools.',
       technologies: ['Next.js', 'TypeScript', 'Three.js', 'Y.js', 'WebSockets'],
       liveUrl: 'https://alchemy.admagic.com/',
       githubUrl: null,
@@ -26,8 +26,8 @@ const Projects: React.FC = () => {
       color: 'from-purple-500 to-pink-500'
     },
     {
-      title: 'RetailFlow – Data Automation Pipeline',
-      description: 'Developed an automated sales data pipeline reducing manual reporting by 40%. Cleaned, enriched, and summarized sales data with modular scripts and integrated testing.',
+      title: 'Retail Flow Pipeline: Automated Data Cleaning Reducing Manual Effort by 40%',
+      description: 'Sales data cleaning and reporting was a manual, error-prone process that consumed significant analyst time (40% manual effort) and introduced inconsistencies, leading to slow and unreliable business intelligence reporting. ',
       longDescription: 'A comprehensive data automation solution that streamlines sales data processing. The pipeline includes data cleaning, enrichment, and summarization capabilities with robust testing and modular architecture. Significantly reduced manual effort and improved data accuracy.',
       technologies: ['Python', 'Pandas', 'NumPy', 'SQL', 'Testing'],
       liveUrl: null,
@@ -37,9 +37,9 @@ const Projects: React.FC = () => {
       color: 'from-green-500 to-teal-500'
     },
     {
-      title: 'Border Crossing Dashboard',
+      title: 'Border Crossing Dashboard: Geospatial Trend Analysis for Seasonal Decision-Making',
       description: 'Created an interactive dashboard analyzing geospatial crossing patterns between U.S.–Canada/Mexico borders. Added drill-downs for seasonal insights and KPIs.',
-      longDescription: 'An interactive Tableau dashboard that provides comprehensive analysis of U.S. border crossing data. Features include geospatial visualizations, seasonal trend analysis, and drill-down capabilities for detailed insights. Built using official Bureau of Transportation Statistics data.',
+      longDescription: 'Decision-makers relied on static, text-heavy reports that failed to provide the interactive geospatial visualization and trend analysis necessary to explore seasonal crossing patterns and predict fluctuations effectively.',
       technologies: ['Tableau', 'SQL', 'Data Visualization', 'Geospatial Analysis'],
       liveUrl: null,
       githubUrl: 'https://github.com/RamVanapalli/Border-Crossing-Dashboard-Tableau-',
