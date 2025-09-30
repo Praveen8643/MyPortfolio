@@ -151,8 +151,12 @@ const Experience: React.FC = () => {
                     >
                       <div className="flex items-start justify-between mb-4">
                         <div className="flex items-center space-x-3">
-                          <div className={`p-2 rounded-lg bg-gradient-to-r ${exp.color}`}>
-                            <Icon size={20} className="text-white" />
+                          <div className="w-12 h-12 rounded-lg overflow-hidden bg-white p-1 flex items-center justify-center">
+                            <img 
+                              src={`/images/${exp.company === 'Ad Magic Inc.' ? 'AdMagic Inc..png' : exp.company === 'Tata Consultancy Services' ? 'Tata Consultancy Services logo.png' : ''}`}
+                              alt={`${exp.company} logo`}
+                              className="w-full h-full object-contain"
+                            />
                           </div>
                           <div>
                             <h4 className="text-xl font-semibold text-white">{exp.position}</h4>
@@ -226,8 +230,12 @@ const Experience: React.FC = () => {
                   className="glass p-6 rounded-xl group hover:neon-glow transition-all duration-300"
                 >
                   <div className="flex items-start space-x-4">
-                    <div className={`p-3 rounded-lg bg-gradient-to-r ${edu.color}`}>
-                      <Icon size={24} className="text-white" />
+                    <div className="w-12 h-12 rounded-lg overflow-hidden bg-white p-1 flex items-center justify-center">
+                      <img 
+                        src={`/images/${edu.institution === 'Southern New Hampshire University' ? 'snhu logo.jpg' : edu.institution === 'SRKR Engineering College' ? 'SRKR Engineering college logo.svg' : ''}`}
+                        alt={`${edu.institution} logo`}
+                        className="w-full h-full object-contain"
+                      />
                     </div>
                     <div className="flex-1">
                       <h4 className="text-lg font-semibold text-white mb-1">{edu.degree}</h4>
