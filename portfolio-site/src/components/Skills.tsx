@@ -176,9 +176,9 @@ const Skills: React.FC = () => {
                         <div className="flex items-center justify-between">
                           <div className="flex items-center space-x-2">
                             <SkillIcon size={16} className="text-slate-400 group-hover/skill:text-cyan-400 transition-colors duration-300" />
-                            <span className="text-slate-300 text-sm group-hover/skill:text-white transition-colors duration-300">{skill.name}</span>
+                            <span className="text-slate-300 text-sm group-hover/skill:text-white transition-colors duration-300 font-mono">{skill.name}</span>
                           </div>
-                          <span className="text-slate-400 text-sm group-hover/skill:text-cyan-400 transition-colors duration-300">{skill.level}%</span>
+                          <span className="text-slate-400 text-sm group-hover/skill:text-cyan-400 transition-colors duration-300 font-mono">{skill.level}%</span>
                         </div>
                         <div className="w-full bg-slate-700 rounded-full h-2 overflow-hidden">
                           <motion.div

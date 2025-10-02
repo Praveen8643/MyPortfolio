@@ -214,7 +214,7 @@ const Projects: React.FC = () => {
                         initial={{ opacity: 0, scale: 0.8 }}
                         animate={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.3, delay: index * 0.1 }}
-                        className="px-3 py-1 bg-slate-700 text-slate-300 rounded-full text-sm"
+                        className="px-3 py-1 bg-slate-700 text-slate-300 rounded-full text-sm font-mono"
                       >
                         {tech}
                       </motion.span>

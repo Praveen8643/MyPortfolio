@@ -144,8 +144,8 @@ const Hero: React.FC = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.3 }}
-                className="text-lg md:text-xl text-white/90 drop-shadow-lg font-serif italic mb-1"
-                style={{ fontFamily: 'Playfair Display, serif' }}
+                className="text-lg md:text-xl text-white/90 drop-shadow-lg font-mono mb-3"
+                style={{ fontFamily: 'JetBrains Mono, Consolas, Monaco, monospace', lineHeight: '1.6' }}
               >
                 {storyText}
                 {!isStoryComplete && (
@@ -166,15 +166,15 @@ const Hero: React.FC = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="text-5xl md:text-7xl font-bold leading-tight -mt-2"
+                className="text-5xl md:text-7xl font-bold leading-tight mt-2"
               >
-                <span className="block gradient-text drop-shadow-2xl">
+                <span className="block gradient-text drop-shadow-2xl" style={{ fontFamily: 'Orbitron, system-ui, sans-serif', fontWeight: '700' }}>
                   {nameText}
                   {nameText.length < fullNameText.length && (
                     <motion.span
                       animate={{ opacity: [0, 1, 0] }}
                       transition={{ duration: 1, repeat: Infinity }}
-                      className="text-cyan-400 ml-1"
+                      className="text-cyan-400 ml-1 font-mono"
                     >
                       |
                     </motion.span>

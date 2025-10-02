@@ -69,8 +69,8 @@ const About: React.FC = () => {
                   that scale, I turn business challenges into <span className="text-green-400 font-semibold">measurable wins</span>.
                 </p>
                 <p className="text-slate-300 leading-relaxed">
-                  Whether I'm building interactive Tableau dashboards, optimizing Spark jobs for 30% faster processing, 
-                  or creating Apex automation that cuts manual work by 40%—I thrive where <span className="text-cyan-400 font-semibold">technology meets business strategy</span>.
+                  Whether I'm building interactive Tableau dashboards, optimizing Spark jobs for <span className="text-green-400 font-mono font-semibold">30% faster</span> processing, 
+                  or creating Apex automation that cuts manual work by <span className="text-green-400 font-mono font-semibold">40%</span>—I thrive where <span className="text-cyan-400 font-semibold">technology meets business strategy</span>.
                 </p>
               </div>
 
@@ -116,7 +116,7 @@ const About: React.FC = () => {
                             </h5>
                             <p className="text-slate-200 leading-relaxed group-hover:text-white transition-colors duration-300">
                               I don't just code—I understand how technology drives business value. 
-                              <span className="font-semibold text-cyan-300">Found 53% incomplete records costing revenue</span> and implemented solutions that directly impact the bottom line.
+                              <span className="font-semibold text-cyan-300">Found <span className="font-mono">53%</span> incomplete records costing revenue</span> and implemented solutions that directly impact the bottom line.
                             </p>
                           </div>
                         </div>

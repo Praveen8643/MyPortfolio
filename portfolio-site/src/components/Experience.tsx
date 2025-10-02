@@ -197,7 +197,7 @@ const Experience: React.FC = () => {
                         <h5 className="text-white font-medium mb-2">Technologies:</h5>
                         <div className="flex flex-wrap gap-2">
                           {exp.technologies.map((tech, idx) => (
-                            <span key={idx} className="px-2 py-1 bg-slate-700 text-slate-300 rounded text-xs">
+                            <span key={idx} className="px-2 py-1 bg-slate-700 text-slate-300 rounded text-xs font-mono">
                               {tech}
                             </span>
                           ))}
