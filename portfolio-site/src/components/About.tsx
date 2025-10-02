@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { BarChart3, TrendingUp, Zap, Award } from 'lucide-react';
+import { BarChart3, TrendingUp, Zap, Award, ArrowRight } from 'lucide-react';
 import { STATS } from '../constants';
 
 const About: React.FC = () => {
@@ -43,132 +43,262 @@ const About: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            Passionate about turning data into stories that drive business decisions
+            Full-stack developer meets data wizard—building solutions that actually work
           </motion.p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Left side - Content */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="space-y-6"
-          >
-            <div className="space-y-4">
-              <h3 className="text-2xl font-semibold text-white">
-                Data-Driven Problem Solver
-              </h3>
-              <p className="text-slate-300 leading-relaxed">
-                I'm a data storyteller with 3+ years of experience transforming raw datasets into 
-                actionable insights, predictive models, and automated reporting pipelines. My passion 
-                lies in building scalable solutions that improve efficiency and unlock measurable business value.
-              </p>
-              <p className="text-slate-300 leading-relaxed">
-                Skilled in SQL, Python, Tableau, and Salesforce, I thrive on bridging the gap between 
-                business strategy and data-driven decisions. I believe that great analytics isn't just 
-                about numbers—it's about understanding the story behind the data and communicating it 
-                effectively to drive action.
-              </p>
-            </div>
-
-            <div className="space-y-4">
-              <h4 className="text-xl font-semibold text-white">What I Love About Data</h4>
-              <ul className="space-y-2 text-slate-300">
-                <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                  <span>Discovering hidden patterns in complex datasets</span>
-                </li>
-                <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                  <span>Building automated solutions that save time and reduce errors</span>
-                </li>
-                <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                  <span>Creating visualizations that make data accessible to everyone</span>
-                </li>
-                <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
-                  <span>Turning insights into actionable business strategies</span>
-                </li>
-              </ul>
-            </div>
-
-            {/* AWS Certification Badge */}
+        <div className="space-y-12">
+          {/* Top Row: Content and Stats aligned */}
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
+            {/* Left side - Content */}
             <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="flex justify-center lg:justify-start"
+              transition={{ duration: 0.8 }}
+              className="space-y-6"
             >
+              {/* Hook */}
+              <div className="space-y-4">
+                <h3 className="text-2xl font-semibold text-white">
+                  Full-Stack Data Engineer & Business Intelligence Specialist 🚀
+                </h3>
+                <p className="text-slate-300 leading-relaxed">
+                  I'm not just a data analyst—I'm a <span className="text-cyan-400 font-semibold">technical problem-solver</span> who builds 
+                  end-to-end solutions. From crafting Python scripts that automate workflows to designing cloud architectures 
+                  that scale, I turn business challenges into <span className="text-green-400 font-semibold">measurable wins</span>.
+                </p>
+                <p className="text-slate-300 leading-relaxed">
+                  Whether I'm building interactive Tableau dashboards, optimizing Spark jobs for 30% faster processing, 
+                  or creating Apex automation that cuts manual work by 40%—I thrive where <span className="text-cyan-400 font-semibold">technology meets business strategy</span>.
+                </p>
+              </div>
+
+              {/* What Makes You Unique */}
+              <div className="space-y-6">
+                <h4 className="text-xl font-semibold text-white">Why I Stand Out</h4>
+                <div className="space-y-4">
+                  <motion.div
+                    whileHover={{ 
+                      scale: 1.02, 
+                      y: -2,
+                      boxShadow: "0 10px 30px rgba(20, 184, 166, 0.1)"
+                    }}
+                    className="relative group overflow-hidden"
+                  >
+                    <div 
+                      className="relative p-6 rounded-xl transition-all duration-500"
+                      style={{
+                        background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(30, 41, 59, 0.7) 100%)',
+                        backdropFilter: 'blur(20px)',
+                        border: '1px solid rgba(148, 163, 184, 0.1)'
+                      }}
+                    >
+                      {/* Subtle gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/5 via-transparent to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                      
+                      {/* Content */}
+                      <div className="relative z-10">
+                        <div className="flex items-start space-x-4">
+                          {/* Icon container */}
+                          <div className="flex-shrink-0">
+                            <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-cyan-500/20 to-teal-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                              <div className="w-6 h-6 bg-gradient-to-r from-cyan-400 to-teal-400 rounded-full flex items-center justify-center">
+                                <div className="w-3 h-3 bg-white rounded-full"></div>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          {/* Text content */}
+                          <div className="flex-1 space-y-2">
+                            <h5 className="text-lg font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">
+                              Technical + Business Acumen
+                            </h5>
+                            <p className="text-slate-200 leading-relaxed group-hover:text-white transition-colors duration-300">
+                              I don't just code—I understand how technology drives business value. 
+                              <span className="font-semibold text-cyan-300">Found 53% incomplete records costing revenue</span> and implemented solutions that directly impact the bottom line.
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Subtle border glow */}
+                      <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-cyan-400/20 transition-all duration-500"></div>
+                    </div>
+                  </motion.div>
+                  
+                  <motion.div
+                    whileHover={{ 
+                      scale: 1.02, 
+                      y: -2,
+                      boxShadow: "0 10px 30px rgba(20, 184, 166, 0.1)"
+                    }}
+                    className="relative group overflow-hidden"
+                  >
+                    <div 
+                      className="relative p-6 rounded-xl transition-all duration-500"
+                      style={{
+                        background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.9) 0%, rgba(30, 41, 59, 0.7) 100%)',
+                        backdropFilter: 'blur(20px)',
+                        border: '1px solid rgba(148, 163, 184, 0.1)'
+                      }}
+                    >
+                      {/* Subtle gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-r from-purple-500/5 via-transparent to-pink-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                      
+                      {/* Content */}
+                      <div className="relative z-10">
+                        <div className="flex items-start space-x-4">
+                          {/* Icon container */}
+                          <div className="flex-shrink-0">
+                            <div className="w-12 h-12 rounded-lg bg-gradient-to-r from-purple-500/20 to-pink-500/20 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                              <div className="w-6 h-6 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full flex items-center justify-center">
+                                <div className="w-3 h-3 bg-white rounded-full"></div>
+                              </div>
+                            </div>
+                          </div>
+                          
+                          {/* Text content */}
+                          <div className="flex-1 space-y-2">
+                            <h5 className="text-lg font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-purple-400 group-hover:to-pink-400 group-hover:bg-clip-text transition-all duration-300">
+                              End-to-End Solutions
+                            </h5>
+                            <p className="text-slate-200 leading-relaxed group-hover:text-white transition-colors duration-300">
+                              From data extraction to cloud deployment to stakeholder presentations—I own the entire pipeline. 
+                              <span className="font-semibold text-purple-300">No handoffs, no gaps, just results.</span>
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                      
+                      {/* Subtle border glow */}
+                      <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-purple-400/20 transition-all duration-500"></div>
+                    </div>
+                  </motion.div>
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Right side - Enhanced Stats Grid */}
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="space-y-8"
+            >
+              {/* Stats Grid with Enhanced Effects */}
+              <div className="grid grid-cols-2 gap-6">
+                {STATS.map((stat, index) => {
+                  const Icon = stat.icon;
+                  return (
+                    <motion.div
+                      key={stat.label}
+                      initial={{ opacity: 0, scale: 0.8 }}
+                      whileInView={{ opacity: 1, scale: 1 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: index * 0.1 }}
+                      whileHover={{ 
+                        scale: 1.05, 
+                        y: -8,
+                        rotateY: 5,
+                        boxShadow: "0 20px 40px rgba(20, 184, 166, 0.15)"
+                      }}
+                      className="relative glass p-6 rounded-xl text-center group transition-all duration-500 overflow-hidden"
+                      style={{
+                        background: 'linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(30, 41, 59, 0.6) 100%)',
+                        backdropFilter: 'blur(16px)',
+                        border: '1px solid rgba(148, 163, 184, 0.1)'
+                      }}
+                    >
+                      {/* Subtle gradient overlay */}
+                      <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/5 via-transparent to-teal-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                      
+                      {/* Subtle glow effect */}
+                      <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-cyan-500/10 to-teal-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 blur-sm"></div>
+                      
+                      {/* Content */}
+                      <div className="relative z-10">
+                        <div className="flex justify-center mb-3">
+                          <motion.div
+                            whileHover={{ rotate: 360, scale: 1.1 }}
+                            transition={{ duration: 0.6 }}
+                          >
+                            <Icon size={32} className="text-cyan-500 group-hover:text-cyan-300 transition-colors duration-300" />
+                          </motion.div>
+                        </div>
+                        <div className="text-3xl font-bold text-white mb-1 group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">
+                          {stat.value}
+                        </div>
+                        <div className="text-sm text-slate-400 group-hover:text-slate-300 transition-colors duration-300">
+                          {stat.label}
+                        </div>
+                      </div>
+                      
+                      {/* Subtle border glow */}
+                      <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-cyan-400/20 transition-all duration-500"></div>
+                    </motion.div>
+                  );
+                })}
+              </div>
+
+              {/* AWS Certification Badge - Positioned under stats grid */}
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.4 }}
+                className="flex justify-center lg:justify-end"
+              >
+                <motion.a
+                  href="https://www.credly.com/badges/3d40c86b-a724-4180-9b54-816255b0a8f8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  whileHover={{ scale: 1.05, y: -2 }}
+                  whileTap={{ scale: 0.95 }}
+                  className="flex items-center space-x-3 bg-gradient-to-r from-orange-500 to-yellow-500 px-6 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
+                  title="View AWS Certification on Credly"
+                >
+                  <img 
+                    src="/images/aws-certified-cloud-practitioner.png" 
+                    alt="AWS Certified Cloud Practitioner" 
+                    className="w-8 h-8 object-contain"
+                  />
+                  <span className="text-white font-semibold">AWS Certified Cloud Practitioner</span>
+                </motion.a>
+              </motion.div>
+            </motion.div>
+          </div>
+
+          {/* Bottom Section: CTA */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="text-center space-y-6"
+          >
+            {/* Actionable CTA */}
+            <h4 className="text-2xl font-semibold text-white">Ready to Build Something Amazing?</h4>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <motion.a
-                href="https://www.credly.com/badges/3d40c86b-a724-4180-9b54-816255b0a8f8"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#contact"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
-                className="flex items-center space-x-3 bg-gradient-to-r from-orange-500 to-yellow-500 px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
-                title="View AWS Certification on Credly"
+                className="inline-flex items-center justify-center px-8 py-4 bg-gradient-to-r from-cyan-500 to-teal-500 text-white font-semibold rounded-lg hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300"
               >
-                <img 
-                  src="/images/aws-certified-cloud-practitioner.png" 
-                  alt="AWS Certified Cloud Practitioner" 
-                  className="w-8 h-8 object-contain"
-                />
-                <span className="text-white font-semibold text-sm">AWS Certified Cloud Practitioner</span>
+                Let's Discuss Your Project
+                <ArrowRight size={18} className="ml-2" />
               </motion.a>
-            </motion.div>
-          </motion.div>
-
-          {/* Right side - Stats and Visual */}
-          <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="space-y-8"
-          >
-            {/* Stats Grid */}
-            <div className="grid grid-cols-2 gap-6">
-              {STATS.map((stat, index) => {
-                const Icon = stat.icon;
-                return (
-                  <motion.div
-                    key={stat.label}
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.5, delay: index * 0.1 }}
-                    whileHover={{ scale: 1.05, y: -5 }}
-                    className="glass p-6 rounded-xl text-center group hover:neon-glow transition-all duration-300"
-                  >
-                    <div className="flex justify-center mb-3">
-                      <Icon size={32} className="text-cyan-500 group-hover:text-cyan-400 transition-colors duration-300" />
-                    </div>
-                    <div className="text-3xl font-bold text-white mb-1">{stat.value}</div>
-                    <div className="text-sm text-slate-400">{stat.label}</div>
-                  </motion.div>
-                );
-              })}
+              <motion.a
+                href="#projects"
+                whileHover={{ scale: 1.05, y: -2 }}
+                whileTap={{ scale: 0.95 }}
+                className="inline-flex items-center justify-center px-8 py-4 glass border border-cyan-500/50 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-500/10 transition-all duration-300"
+              >
+                See My Technical Projects
+              </motion.a>
             </div>
-
-            {/* Fun Fact */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="glass p-6 rounded-xl"
-            >
-              <h4 className="text-lg font-semibold text-white mb-3">💭 Fun Fact</h4>
-              <p className="text-slate-300 text-sm leading-relaxed">
-                When I'm not analyzing data, I express my highs and lows through poetry, 
-                weaving emotions into words to find clarity and inspiration. This creative 
-                outlet helps me approach data problems from unique perspectives!
-              </p>
-            </motion.div>
           </motion.div>
         </div>
       </div>
