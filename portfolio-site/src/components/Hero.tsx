@@ -61,13 +61,13 @@ const Hero: React.FC = () => {
               } else {
                 clearInterval(nameInterval);
               }
-            }, 150); // Slightly slower for dramatic effect
-          }, 800);
+            }, 75); // 50% faster: 150ms → 75ms
+          }, 400); // 50% faster: 800ms → 400ms
         }
-      }, 80); // Story typing speed
+      }, 40); // 50% faster: 80ms → 40ms
       
       return () => clearInterval(storyInterval);
-    }, 1000); // Start after 1 second
+    }, 500); // 50% faster: 1000ms → 500ms
     
     return () => clearTimeout(startTyping);
   }, []);
