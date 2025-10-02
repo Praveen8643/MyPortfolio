@@ -71,3 +71,45 @@ export interface FormData {
 }
 
 export type SubmitStatus = 'idle' | 'success' | 'error';
+
+// Resume-related types
+export interface ResumeConfig {
+  url: string;
+  filename: string;
+  title: string;
+  description: string;
+}
+
+export interface ResumeModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+  config?: Partial<ResumeConfig>;
+  showDownloadButton?: boolean;
+  className?: string;
+}
+
+export interface ResumeViewerProps {
+  config: ResumeConfig;
+  onError?: (error: Error) => void;
+  onLoad?: () => void;
+  className?: string;
+}
+
+export interface ResumeContextType {
+  isModalOpen: boolean;
+  openModal: (config?: Partial<ResumeConfig>) => void;
+  closeModal: () => void;
+  config: ResumeConfig;
+}
+
+export type ResumeAction = 
+  | { type: 'OPEN_MODAL'; payload?: Partial<ResumeConfig> }
+  | { type: 'CLOSE_MODAL' }
+  | { type: 'SET_CONFIG'; payload: ResumeConfig };
+
+export interface UseResumeReturn {
+  isOpen: boolean;
+  openModal: (config?: Partial<ResumeConfig>) => void;
+  closeModal: () => void;
+  config: ResumeConfig;
+}

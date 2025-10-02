@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Instagram, Download } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react';
+import { useResume } from '../contexts/ResumeContext';
+import ResumeButton from './ResumeButton';
 
 const Contact: React.FC = () => {
   const [formData, setFormData] = useState({
@@ -11,6 +13,9 @@ const Contact: React.FC = () => {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  
+  // Resume context
+  const { openModal } = useResume();
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({
@@ -209,7 +214,7 @@ const Contact: React.FC = () => {
               </div>
             </div>
 
-            {/* Download Resume */}
+            {/* View Resume */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -217,16 +222,14 @@ const Contact: React.FC = () => {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="pt-4"
             >
-              <motion.a
-                href="/resume.pdf"
-                download="Swamy_Sitha_Ram_Vanapalli_Resume.pdf"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="inline-flex items-center space-x-2 bg-gradient-to-r from-cyan-500 to-teal-500 text-white px-6 py-3 rounded-full font-medium hover:shadow-lg hover:shadow-cyan-500/25 transition-all duration-300"
+              <ResumeButton
+                variant="primary"
+                size="md"
+                onOpenModal={() => openModal()}
+                className="inline-flex"
               >
-                <Download size={20} />
-                <span>Download Resume</span>
-              </motion.a>
+                View Resume
+              </ResumeButton>
             </motion.div>
           </motion.div>
 

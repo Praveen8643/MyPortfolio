@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
-import { ChevronDown, Download, ExternalLink } from 'lucide-react';
+import { ChevronDown, ExternalLink } from 'lucide-react';
 import { PERSONAL_INFO } from '../constants';
 import { useMagneticHover } from '../hooks/useMagneticHover';
 import { useParallaxScroll } from '../hooks/useParallaxScroll';
+import { useResume } from '../contexts/ResumeContext';
+import ResumeButton from './ResumeButton';
 
 const Hero: React.FC = () => {
   const [storyText, setStoryText] = useState('');
@@ -12,9 +14,11 @@ const Hero: React.FC = () => {
   const [showName, setShowName] = useState(false);
   const [isStoryComplete, setIsStoryComplete] = useState(false);
   
+  // Resume context
+  const { openModal } = useResume();
+  
   // Magnetic hover refs for CTA buttons
   const ctaMagneticRef = useMagneticHover({ strength: 0.3, range: 50 });
-  const resumeMagneticRef = useMagneticHover({ strength: 0.3, range: 50 });
   const scrollMagneticRef = useMagneticHover({ strength: 0.2, range: 40 });
   
   // Parallax scroll effects
@@ -224,18 +228,14 @@ const Hero: React.FC = () => {
                 <ExternalLink size={20} className="group-hover:translate-x-1 group-hover:rotate-12 transition-transform duration-300 relative z-10" />
               </motion.button>
 
-              <motion.a
-                ref={resumeMagneticRef as React.RefObject<HTMLAnchorElement>}
-                href="/resume.pdf"
-                download="Swamy_Sitha_Ram_Vanapalli_Resume.pdf"
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="group glass border border-cyan-500/50 text-cyan-400 px-8 py-4 rounded-full font-semibold text-lg flex items-center space-x-2 hover:bg-cyan-500/10 transition-all duration-300 relative overflow-hidden"
+              <ResumeButton
+                variant="secondary"
+                size="lg"
+                onOpenModal={() => openModal()}
+                className="glass border border-cyan-500/50"
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 to-teal-500/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <Download size={20} className="group-hover:translate-y-1 group-hover:rotate-12 transition-transform duration-300 relative z-10" />
-                <span className="relative z-10">Download Resume</span>
-              </motion.a>
+                View Resume
+              </ResumeButton>
             </motion.div>
           )}
 
