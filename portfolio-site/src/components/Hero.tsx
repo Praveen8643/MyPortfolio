@@ -196,6 +196,7 @@ const Hero: React.FC = () => {
             </motion.p>
           )}
 
+
           {/* Description */}
           {nameText === fullNameText && (
             <motion.p

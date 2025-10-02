@@ -142,11 +142,30 @@ const Skills: React.FC = () => {
                 {/* Animated background gradient */}
                 <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
                 
-                <div className="flex items-center mb-4 relative z-10">
-                  <div className={`p-3 rounded-lg bg-gradient-to-r ${category.color} mr-4 group-hover:scale-110 transition-transform duration-300`}>
-                    <Icon size={24} className="text-white group-hover:rotate-12 transition-transform duration-300" />
+                <div className="flex items-center justify-between mb-4 relative z-10">
+                  <div className="flex items-center">
+                    <div className={`p-3 rounded-lg bg-gradient-to-r ${category.color} mr-4 group-hover:scale-110 transition-transform duration-300`}>
+                      <Icon size={24} className="text-white group-hover:rotate-12 transition-transform duration-300" />
+                    </div>
+                    <h3 className="text-xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">{category.title}</h3>
                   </div>
-                  <h3 className="text-xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">{category.title}</h3>
+                  {/* AWS Certification Badge */}
+                  {category.title === 'Cloud & Databases' && (
+                    <motion.div
+                      initial={{ scale: 0 }}
+                      whileInView={{ scale: 1 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 0.5, delay: 0.3 }}
+                      className="flex items-center space-x-2 bg-gradient-to-r from-orange-500 to-yellow-500 px-2 py-1 rounded-full"
+                    >
+                      <img 
+                        src="/images/aws-certified-cloud-practitioner.png" 
+                        alt="AWS Certified" 
+                        className="w-5 h-5 object-contain"
+                      />
+                      <span className="text-white text-xs font-medium">Certified</span>
+                    </motion.div>
+                  )}
                 </div>
                 
                 <div className="space-y-3 relative z-10">

@@ -94,6 +94,32 @@ const About: React.FC = () => {
                 </li>
               </ul>
             </div>
+
+            {/* AWS Certification Badge */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="flex justify-center lg:justify-start"
+            >
+              <motion.a
+                href="https://www.credly.com/badges/3d40c86b-a724-4180-9b54-816255b0a8f8"
+                target="_blank"
+                rel="noopener noreferrer"
+                whileHover={{ scale: 1.05, y: -2 }}
+                whileTap={{ scale: 0.95 }}
+                className="flex items-center space-x-3 bg-gradient-to-r from-orange-500 to-yellow-500 px-4 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer"
+                title="View AWS Certification on Credly"
+              >
+                <img 
+                  src="/images/aws-certified-cloud-practitioner.png" 
+                  alt="AWS Certified Cloud Practitioner" 
+                  className="w-8 h-8 object-contain"
+                />
+                <span className="text-white font-semibold text-sm">AWS Certified Cloud Practitioner</span>
+              </motion.a>
+            </motion.div>
           </motion.div>
 
           {/* Right side - Stats and Visual */}
