@@ -31,20 +31,29 @@ const Contact: React.FC = () => {
     setSubmitStatus('idle');
 
     try {
-      const response = await fetch('/api/contact', {
+      const apiUrl = (import.meta as any).env?.VITE_CONTACT_API_URL || '/api/contact';
+      const response = await fetch(apiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
       });
 
       if (!response.ok) {
-        throw new Error('Failed to send');
+        let errMsg = 'Failed to send';
+        try {
+          const data = await response.json();
+          errMsg = data?.error || errMsg;
+          // Optional extra detail for console only
+          if (data?.details) console.error('Contact API error:', data.details);
+        } catch {}
+        throw new Error(errMsg);
       }
 
       setSubmitStatus('success');
       setFormData({ name: '', email: '', subject: '', message: '' });
     } catch (err) {
       setSubmitStatus('error');
+      console.error('Contact form submission failed:', err);
     } finally {
       setIsSubmitting(false);
       setTimeout(() => setSubmitStatus('idle'), 3000);
