@@ -22,6 +22,25 @@ const Experience: React.FC = () => {
       technologies: ['Salesforce', 'Tableau', 'Apex', 'SOQL', 'Data Integration']
     },
     {
+      company: 'Amusement Park Investment LLC',
+      position: 'Marketing Data Analyst',
+      duration: 'Jan 2023 – Present',
+      location: 'MA, USA',
+      type: 'Full-time',
+      icon: TrendingUp,
+      color: 'from-indigo-500 to-purple-500',
+      achievements: [
+        'Analyzed marketing and operations data to identify trends that supported measurable improvements in customer engagement and revenue',
+        'Built automated Tableau dashboards, reducing manual reporting time by roughly 30–40% and improving KPI visibility',
+        'Used SQL and Python to clean, integrate, and model datasets, improving accuracy and speed of segmentation, forecasting, and performance analysis',
+        'Assessed campaign impact through pre/post analysis and A/B tests, helping improve ROI and promotional effectiveness',
+        'Identified behavioral and sales patterns that supported pricing, targeting, and promotional strategies, contributing to higher response rates',
+        'Developed foot-traffic and sales forecasts using statistical and time-series techniques to support staffing and inventory planning',
+        'Translated analytical insights into clear recommendations for marketing and operations teams'
+      ],
+      technologies: ['SQL', 'Python', 'Tableau', 'Excel', 'Snowflake', 'AWS', 'A/B Testing', 'Segmentation', 'Forecasting', 'Reporting Automation']
+    },
+    {
       company: 'Tata Consultancy Services',
       position: 'Jr. Data Analyst',
       duration: 'Aug 2021 – Mar 2023',
