@@ -220,7 +220,7 @@ const RamBot: React.FC = () => {
     }
 
     if (lowerQuery.includes('contact') || lowerQuery.includes('email') || lowerQuery.includes('reach')) {
-      return "You can reach me at swamysitharam.vanapalli@snhu.edu or give me a call at +1 (603) 512-2174. I'm always excited to discuss new opportunities and how I can help solve data challenges!";
+      return "You can reach me at swamysitharam.vanapalli@snhu.edu. I'm always excited to discuss new opportunities and how I can help solve data challenges!";
     }
 
     if (lowerQuery.includes('hello') || lowerQuery.includes('hi') || lowerQuery.includes('hey')) {

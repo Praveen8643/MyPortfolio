@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react';
+import { Mail, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react';
 import { useResume } from '../contexts/ResumeContext';
 import ResumeButton from './ResumeButton';
 
@@ -67,13 +67,6 @@ const Contact: React.FC = () => {
       value: 'swamysitharam.vanapalli@snhu.edu',
       link: 'mailto:swamysitharam.vanapalli@snhu.edu',
       color: 'from-blue-500 to-cyan-500'
-    },
-    {
-      icon: Phone,
-      label: 'Phone',
-      value: '+1 (603) 512-2174',
-      link: 'tel:+16035122174',
-      color: 'from-green-500 to-teal-500'
     },
     {
       icon: MapPin,

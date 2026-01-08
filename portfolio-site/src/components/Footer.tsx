@@ -108,11 +108,6 @@ const Footer: React.FC = () => {
                 </a>
               </p>
               <p className="text-sm">
-                📱 <a href="tel:+16035122174" className="hover:text-cyan-400 transition-colors duration-200">
-                  +1 (603) 512-2174
-                </a>
-              </p>
-              <p className="text-sm">
                 📍 Boston, MA (Open to Relocate)
               </p>
             </div>
