@@ -74,6 +74,7 @@ const Skills: React.FC = () => {
   ];
 
   const certifications = [
+    { name: 'Succeed in the Age of AI', issuer: 'Udemy' },
     { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services' },
     { name: 'SQL for Data Analysis', issuer: 'Udemy' },
   ];

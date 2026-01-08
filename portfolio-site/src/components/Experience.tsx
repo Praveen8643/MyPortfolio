@@ -9,7 +9,7 @@ const Experience: React.FC = () => {
       position: 'Jr. Data Scientist',
       duration: 'Feb 2025 – Present',
       location: 'Boston, MA',
-      type: 'Full-time',
+      type: 'Part-time',
       icon: Building,
       color: 'from-blue-500 to-cyan-500',
       achievements: [
@@ -26,7 +26,7 @@ const Experience: React.FC = () => {
       position: 'Marketing Data Analyst',
       duration: 'Jan 2023 – Present',
       location: 'MA, USA',
-      type: 'Full-time',
+      type: 'Part-time',
       icon: TrendingUp,
       color: 'from-indigo-500 to-purple-500',
       achievements: [
