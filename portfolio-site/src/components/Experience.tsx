@@ -6,7 +6,7 @@ const Experience: React.FC = () => {
   const experiences = [
     {
       company: 'Ad Magic Inc.',
-      position: 'Business Data Analyst',
+      position: 'Jr. Data Scientist',
       duration: 'Feb 2025 – Present',
       location: 'Boston, MA',
       type: 'Full-time',

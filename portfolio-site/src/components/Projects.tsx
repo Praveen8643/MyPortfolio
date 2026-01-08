@@ -15,9 +15,9 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
-      title: 'Alchemy Editor: Full-Stack 60FPS Rendering & 50+ Concurrent User Support',
-      description:  'The client lacked a high-performance, collaborative design platform with real-time editing and professional-grade features (like print-ready export and keyframe animation) needed to scale creative production across multiple teams.',
-      longDescription:'Architected a 2D/3D hybrid design editor with real-time collaboration (Y.js + WebSockets). Built snapping guides, animation system, and export engine (PNG/PDF, 300 DPI). Comparable to Illustrator/Figma-level design tools.',
+      title: 'Alchemy Editor: Real-Time 2D/3D Visual Editor with Collaborative Features',
+      description: 'The client lacked a high-performance, collaborative design platform with real-time editing and professional-grade features (like print-ready export and keyframe animation) needed to scale creative production across multiple teams.',
+      longDescription: 'Architected a real-time 2D/3D hybrid visual editor with collaborative Y.js/WebSocket syncing, advanced design tools, and a modular, high-performance architecture delivering 60 fps rendering at scale. Built with Next.js, TypeScript, and Three.js to create a professional-grade design platform comparable to Illustrator/Figma-level tools.',
       technologies: ['Next.js', 'TypeScript', 'Three.js', 'Y.js', 'WebSockets'],
       liveUrl: 'https://alchemy.admagic.com/',
       githubUrl: null,
@@ -26,20 +26,20 @@ const Projects: React.FC = () => {
       color: 'from-purple-500 to-pink-500'
     },
     {
-      title: 'Retail Flow Pipeline: Automated Data Cleaning Reducing Manual Effort by 40%',
-      description: 'Sales data cleaning and reporting was a manual, error-prone process that consumed significant analyst time (40% manual effort) and introduced inconsistencies, leading to slow and unreliable business intelligence reporting. ',
-      longDescription: 'A comprehensive data automation solution that streamlines sales data processing. The pipeline includes data cleaning, enrichment, and summarization capabilities with robust testing and modular architecture. Significantly reduced manual effort and improved data accuracy.',
-      technologies: ['Python', 'Pandas', 'NumPy', 'SQL', 'Testing'],
+      title: 'Teanantship: Multi-Tenant Listing Platform with Scalable Architecture',
+      description: 'Organizations needed a scalable listing platform that could support multiple regional sites under one architecture, with user submissions, admin approval workflows, and role-based access control to manage content efficiently across different markets.',
+      longDescription: 'Developed a comprehensive multi-tenant listing platform using Next.js and Payload CMS with user submissions, admin approval workflows, role-based access, and reusable business-logic modules supporting multiple regional sites under one scalable architecture. The platform enables seamless content management and distribution across different markets while maintaining centralized control.',
+      technologies: ['Next.js', 'Payload CMS', 'TypeScript', 'Multi-Tenant Architecture'],
       liveUrl: null,
-      githubUrl: 'https://github.com/RamVanapalli/retailflow-data-automation',
-      category: 'Data Science',
+      githubUrl: null,
+      category: 'Web Development',
       icon: Zap,
       color: 'from-green-500 to-teal-500'
     },
     {
-      title: 'Border Crossing Dashboard: Geospatial Trend Analysis for Seasonal Decision-Making',
-      description: 'Created an interactive dashboard analyzing geospatial crossing patterns between U.S.–Canada/Mexico borders. Added drill-downs for seasonal insights and KPIs.',
-      longDescription: 'Decision-makers relied on static, text-heavy reports that failed to provide the interactive geospatial visualization and trend analysis necessary to explore seasonal crossing patterns and predict fluctuations effectively.',
+      title: 'Interactive Geospatial Tableau Dashboard: Seasonal Border-Crossing Analysis',
+      description: 'Leadership needed better insights into seasonal border-crossing trends and regional movement patterns to make informed operational decisions, but existing reports lacked interactive geospatial visualization capabilities.',
+      longDescription: 'Developed an Interactive Geospatial Tableau Dashboard enabling leadership to analyze seasonal border-crossing trends and uncover regional movement patterns for operational decision-making. The dashboard provides drill-down capabilities, interactive maps, and trend analysis to support strategic planning and resource allocation.',
       technologies: ['Tableau', 'SQL', 'Data Visualization', 'Geospatial Analysis'],
       liveUrl: null,
       githubUrl: 'https://github.com/RamVanapalli/Border-Crossing-Dashboard-Tableau-',

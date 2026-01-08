@@ -130,14 +130,14 @@ const RamBot: React.FC = () => {
     },
     'experience': {
       responses: [
-        "I've been working in data analytics for over 3 years, starting as an intern at TCS and now as a Business Data Analyst at AdMagic Inc. Each role has taught me something valuable about turning data into business insights.",
+        "I've been working in data analytics for over 5 years, starting as an intern at TCS and now as a Jr. Data Scientist at AdMagic Inc. Each role has taught me something valuable about turning data into business insights.",
         "My journey began with learning the fundamentals of data analysis, then progressed to building complex dashboards and automation systems. I've worked with everything from Excel to advanced cloud platforms.",
         "What I love most about data analytics is the problem-solving aspect. Every project presents unique challenges, and I enjoy finding creative solutions that deliver measurable business value."
       ],
       context: 'professional journey in data analytics and business intelligence',
       skills: ['Data Analysis', 'Business Intelligence', 'Problem Solving'],
       tools: ['Analytics Tools', 'Business Process', 'Strategic Thinking'],
-      metrics: ['3+ years experience', 'Multiple successful projects', 'Continuous learning and growth']
+      metrics: ['5+ years experience', 'Multiple successful projects', 'Continuous learning and growth']
     },
     'education': {
       responses: [
@@ -196,7 +196,7 @@ const RamBot: React.FC = () => {
 
     // Handle specific question types with conversational responses
     if (lowerQuery.includes('experience') || lowerQuery.includes('background') || lowerQuery.includes('career')) {
-      return "I've been working in data analytics for over 3 years, starting as an intern at TCS and now as a Business Data Analyst at AdMagic Inc. Each role has taught me something valuable about turning data into business insights. What I love most is the problem-solving aspect - every project presents unique challenges, and I enjoy finding creative solutions that deliver measurable business value.";
+      return "I've been working in data analytics for over 5 years, starting as an intern at TCS and now as a Jr. Data Scientist at AdMagic Inc. Each role has taught me something valuable about turning data into business insights. What I love most is the problem-solving aspect - every project presents unique challenges, and I enjoy finding creative solutions that deliver measurable business value.";
     }
 
     if (lowerQuery.includes('skills') || lowerQuery.includes('technologies') || lowerQuery.includes('expertise')) {
