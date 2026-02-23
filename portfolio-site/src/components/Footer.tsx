@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
     {
       name: 'Email',
       icon: Mail,
-      url: 'mailto:swamysitharam.vanapalli@snhu.edu',
+      url: 'mailto:ramvanapalli7@gmail.com',
       color: 'hover:text-cyan-400'
     }
   ];
@@ -61,10 +61,10 @@ const Footer: React.FC = () => {
           >
             <h3 className="text-2xl font-bold gradient-text">Swamy Sitha Ram Vanapalli</h3>
             <p className="text-slate-300 leading-relaxed">
-              Data Analyst | Jr. Data Scientist | AWS Certified
+              Business & Performance Analyst | BI Dashboarding | Data Governance
             </p>
             <p className="text-slate-400 text-sm">
-              Transforming raw data into actionable insights that drive business success.
+              Turning messy operational data into dashboards and decisions that stick.
             </p>
           </motion.div>
 
@@ -103,12 +103,12 @@ const Footer: React.FC = () => {
             <h4 className="text-lg font-semibold text-white">Get In Touch</h4>
             <div className="space-y-2 text-slate-300">
               <p className="text-sm">
-                📧 <a href="mailto:swamysitharam.vanapalli@snhu.edu" className="hover:text-cyan-400 transition-colors duration-200">
-                  swamysitharam.vanapalli@snhu.edu
+                📧 <a href="mailto:ramvanapalli7@gmail.com" className="hover:text-cyan-400 transition-colors duration-200">
+                  ramvanapalli7@gmail.com
                 </a>
               </p>
               <p className="text-sm">
-                📍 Boston, MA (Open to Relocate)
+                📍 Boston, MA — Open to Relocation to Anaheim, CA
               </p>
             </div>
           </motion.div>

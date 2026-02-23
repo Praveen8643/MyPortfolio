@@ -27,40 +27,40 @@ const RamBot: React.FC = () => {
   const [pipelineProgress, setPipelineProgress] = useState(0);
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
-  // RamBot's Knowledge Base - Comprehensive and Conversational
+  // RamBot's Knowledge Base - Comprehensive and Conversational (aligned with resume)
   const knowledgeBase: KnowledgeBase = {
-    'retail flow': {
+    'salesforce crm': {
       responses: [
-        "Ah, RetailFlow! This was one of my favorite projects. I built a Python-based automation pipeline that completely transformed how sales data was processed. Instead of spending hours manually cleaning and formatting data, the system now handles everything automatically.",
-        "RetailFlow is essentially a smart data pipeline that takes messy sales data and turns it into clean, actionable insights. I used Python with Pandas and NumPy to build modular scripts that can handle different data formats and quality issues.",
-        "The coolest part about RetailFlow is how it reduced manual work by 40%. I created automated data cleaning routines that identify and fix common issues like missing values, duplicate records, and formatting inconsistencies."
+        "I audited a Salesforce reporting environment and uncovered 12 misaligned fields and 3 broken pipeline stages causing teams to work off bad numbers. I rebuilt the data model, rewrote SOQL queries, and consolidated 7 legacy reports into one clean dashboard suite. Documented the full data flow as a governance handoff artifact.",
+        "The Salesforce CRM Performance Audit was a critical project. I identified data integrity issues that were costing the organization credibility. After rebuilding the data model and SOQL queries, the team now has a single source of truth.",
+        "This project taught me a lot about data governance. I documented the full data flow for handoff, making it easier for new analysts to onboard and for teams to trust their numbers."
       ],
-      context: 'automated sales data cleaning and reporting pipeline',
-      skills: ['Python', 'Pandas', 'NumPy', 'SQL', 'Testing'],
-      tools: ['Data Pipeline', 'Automation', 'Quality Assurance'],
-      metrics: ['40% reduction in manual effort', 'Improved data accuracy', 'Faster reporting cycles']
+      context: 'Salesforce reporting audit, data model rebuild, and governance documentation',
+      skills: ['Salesforce', 'SOQL', 'Power BI', 'Data Governance'],
+      tools: ['Data Audit', 'KPI Dashboarding', 'Governance Handoff'],
+      metrics: ['12 misaligned fields fixed', '7 reports consolidated', 'Full data flow documented']
     },
-    'border crossing dashboard': {
+    'geospatial operations dashboard': {
       responses: [
-        "The Border Crossing Dashboard was a game-changer for understanding transportation patterns! I built this interactive Tableau dashboard that lets users explore geospatial data between U.S. borders with Canada and Mexico.",
-        "This project was all about making complex border crossing data accessible. Instead of static reports, I created drill-down capabilities that show seasonal trends, peak crossing times, and regional patterns.",
-        "What makes this dashboard special is its geospatial visualization. Users can click on different border points to see detailed crossing statistics, and the data updates dynamically based on their selections."
+        "I built an interactive Tableau dashboard analyzing seasonal border-crossing and regional movement patterns used by leadership for operational forecasting and resource allocation decisions.",
+        "This geospatial dashboard lets leadership explore complex border-crossing data with drill-down capabilities. Instead of static reports, users can see seasonal trends, peak crossing times, and regional patterns.",
+        "The dashboard directly supports operational decision-making—helping leadership plan staffing, inventory, and resource allocation based on seasonal patterns and regional movement data."
       ],
-      context: 'interactive geospatial analysis of border crossing data',
+      context: 'interactive geospatial Tableau dashboard for operational forecasting',
       skills: ['Tableau', 'SQL', 'Data Visualization', 'Geospatial Analysis'],
-      tools: ['Dashboard', 'Interactive Analytics', 'Trend Analysis'],
-      metrics: ['Interactive drill-downs', 'Seasonal trend analysis', 'Real-time data exploration']
+      tools: ['Dashboard', 'Operational Analytics', 'Trend Analysis'],
+      metrics: ['Seasonal trend analysis', 'Resource allocation support', 'Leadership decision-making']
     },
-    'alchemy visual editor': {
+    'multi-site reporting platform': {
       responses: [
-        "Alchemy Visual Editor is my most ambitious project! I architected a 2D/3D hybrid design editor that rivals professional tools like Illustrator and Figma. The real-time collaboration feature was particularly challenging to implement.",
-        "This editor combines the best of both 2D and 3D design worlds. Users can create flat designs and then add depth and perspective, all while collaborating in real-time with team members.",
-        "The export engine was a technical masterpiece - it can generate high-quality PNG and PDF files at 300 DPI, which is professional print quality. I built this using Next.js and Three.js for the 3D rendering."
+        "I designed a multi-tenant data platform with role-based access, admin approval workflows, and shared business-logic modules supporting KPI reporting across multiple regional operations under one scalable architecture.",
+        "This platform enables KPI reporting across multiple regional sites without duplicating logic. Role-based access and admin approval workflows ensure data governance while shared modules reduce maintenance overhead.",
+        "The multi-tenant architecture was key—one platform, multiple regional sites, centralized control. Admin approval workflows and role-based access keep data quality high across operations."
       ],
-      context: '2D/3D hybrid design editor with real-time collaboration',
-      skills: ['Next.js', 'TypeScript', 'Three.js', 'Y.js', 'WebSockets'],
-      tools: ['Design Editor', 'Real-time Collaboration', 'Export Engine'],
-      metrics: ['300 DPI export quality', 'Real-time collaboration', 'Professional-grade design tools']
+      context: 'multi-tenant KPI reporting platform with RBAC and approval workflows',
+      skills: ['Multi-Tenant Architecture', 'Role-Based Access', 'KPI Reporting'],
+      tools: ['Data Platform', 'Workflow Automation', 'Governance'],
+      metrics: ['Multiple regional sites', 'Centralized business logic', 'Role-based access']
     },
     'apex': {
       responses: [
@@ -72,6 +72,17 @@ const RamBot: React.FC = () => {
       skills: ['Apex', 'Salesforce', 'SOQL', 'Data Integration'],
       tools: ['Automation', 'Data Quality', 'Salesforce Development'],
       metrics: ['40% reduction in manual oversight', 'Automated data validation', 'Improved data consistency']
+    },
+    'power bi': {
+      responses: [
+        "Power BI is central to my current role! I own and maintain executive KPI dashboards in Power BI, pulling from Salesforce CRM and third-party data sources to give leadership a single source of truth on company performance.",
+        "I've built Power BI dashboards that reduced weekly reporting prep from ~8 hours to under 2. I pilot new KPI modules end-to-end—from scoping with business users to validating calculations with IT and running UAT before production launch.",
+        "Power BI combined with strong data governance lets me deliver dashboards that teams actually trust. I document data dictionaries and maintain system flow maps as part of ongoing governance efforts."
+      ],
+      context: 'executive KPI dashboards and BI reporting',
+      skills: ['Power BI', 'KPI Development', 'Salesforce', 'Data Governance'],
+      tools: ['Dashboard', 'Executive Reporting', 'Data Integration'],
+      metrics: ['Single source of truth', '8 hrs → 2 hrs reporting prep', 'UAT before production']
     },
     'tableau': {
       responses: [
@@ -130,25 +141,25 @@ const RamBot: React.FC = () => {
     },
     'experience': {
       responses: [
-        "I've been working in data analytics for over 5 years, starting as an intern at TCS and now as a Jr. Data Scientist at AdMagic Inc. Each role has taught me something valuable about turning data into business insights.",
-        "My journey began with learning the fundamentals of data analysis, then progressed to building complex dashboards and automation systems. I've worked with everything from Excel to advanced cloud platforms.",
-        "What I love most about data analytics is the problem-solving aspect. Every project presents unique challenges, and I enjoy finding creative solutions that deliver measurable business value."
+        "I've been working in business analytics for 5 years, starting as a Data Analyst Intern at TCS and now as Performance & BI Analyst at AdMagic Inc. Each role taught me how to turn messy operational data into dashboards and decisions that stick.",
+        "My journey: Data Analyst Intern at TCS → Jr. Data Analyst at TCS → Operations & Performance Analyst at Amusement Park Investment LLC → Performance & BI Analyst at AdMagic Inc. I've built KPI reporting systems in Tableau and Power BI, cutting manual reporting by up to 40%.",
+        "What I love most is owning a project from data dictionary to executive presentation. I pilot new KPI modules end-to-end—scoping with business users, validating with IT, and running UAT before production launch."
       ],
-      context: 'professional journey in data analytics and business intelligence',
-      skills: ['Data Analysis', 'Business Intelligence', 'Problem Solving'],
-      tools: ['Analytics Tools', 'Business Process', 'Strategic Thinking'],
-      metrics: ['5+ years experience', 'Multiple successful projects', 'Continuous learning and growth']
+      context: 'professional journey in business analytics and BI',
+      skills: ['Power BI', 'Tableau', 'KPI Development', 'Data Governance'],
+      tools: ['BI Dashboarding', 'Operations Analytics', 'Strategic Thinking'],
+      metrics: ['5 years experience', '40% manual reporting cut', '30% data pipeline accuracy improvement']
     },
     'education': {
       responses: [
-        "I'm currently pursuing my M.S. in Business Analytics at Southern New Hampshire University with a 3.97 GPA. My undergraduate degree is in Civil Engineering from SRKR Engineering College.",
-        "My educational background gives me a unique perspective on data analysis. The engineering foundation taught me systematic problem-solving, while the business analytics program focuses on practical applications.",
-        "I chose to transition from engineering to data analytics because I was fascinated by how data can drive business decisions. The combination of technical skills and business understanding is what makes me effective."
+        "I earned my M.S. in Business Analytics from Southern New Hampshire University with a 4.0 GPA (Dec 2024). I received the Charles and Barbara Bickford International Scholarship and Graduate Award for Academic Excellence.",
+        "My undergraduate degree is a B.Tech in Computer Science & Engineering from SRKR Engineering College with a 3.85 GPA (Aug 2021). I also received the State Government Merit Scholarship.",
+        "The combination of Computer Science and Business Analytics gives me a strong technical foundation and the business acumen to translate data into decisions that leadership can act on."
       ],
-      context: 'academic background and continuous learning',
-      skills: ['Business Analytics', 'Engineering', 'Problem Solving'],
+      context: 'academic background in CS and business analytics',
+      skills: ['Business Analytics', 'Computer Science', 'Problem Solving'],
       tools: ['Academic Research', 'Critical Thinking', 'Analytical Skills'],
-      metrics: ['3.97 GPA', 'M.S. in Business Analytics', 'Engineering foundation']
+      metrics: ['M.S. GPA 4.0', 'B.Tech GPA 3.85', 'International Scholarship recipient']
     }
   };
 
@@ -164,7 +175,7 @@ const RamBot: React.FC = () => {
     if (isOpen && messages.length === 0) {
       // Initial greeting
       setTimeout(() => {
-        addMessage("Hello! I'm RamBot, your Actionable Insights Engine. I can tell you about Ram's projects, technical skills, and experience in data analytics. What would you like to know?", false);
+        addMessage("Hello! I'm RamBot, your Actionable Insights Engine. I can tell you about Ram's projects, BI & analytics skills, and experience in business performance analysis. What would you like to know?", false);
       }, 500);
     }
   }, [isOpen]);
@@ -196,43 +207,43 @@ const RamBot: React.FC = () => {
 
     // Handle specific question types with conversational responses
     if (lowerQuery.includes('experience') || lowerQuery.includes('background') || lowerQuery.includes('career')) {
-      return "I've been working in data analytics for over 5 years, starting as an intern at TCS and now as a Jr. Data Scientist at AdMagic Inc. Each role has taught me something valuable about turning data into business insights. What I love most is the problem-solving aspect - every project presents unique challenges, and I enjoy finding creative solutions that deliver measurable business value.";
+      return "I've been in business analytics for 5 years: Data Analyst Intern at TCS → Jr. Data Analyst at TCS → Operations & Performance Analyst at Amusement Park Investment LLC → Performance & BI Analyst at AdMagic Inc. I've built KPI reporting systems in Tableau and Power BI, cutting manual reporting by up to 40%. I pilot new KPI modules end-to-end—from scoping to UAT to production launch.";
     }
 
     if (lowerQuery.includes('skills') || lowerQuery.includes('technologies') || lowerQuery.includes('expertise')) {
-      return "My technical stack is pretty diverse! I'm strongest in Python and SQL for data processing, Tableau for visualization, and Salesforce for business automation. I've also worked with AWS for cloud computing and various ML libraries for predictive modeling. The key is knowing when to use each tool for maximum impact.";
+      return "My stack: BI & Visualization (Tableau, Power BI, KPI Development), Analysis (Root Cause, Operational, Productivity, Forecasting, A/B Testing, FP&A), Data (SQL, Python, Advanced Excel, ETL, Data Governance), Platforms (Salesforce, Snowflake, AWS, MySQL, PostgreSQL, GitHub). Certifications: AWS Cloud Practitioner, Succeed in the Age of AI, Advanced Data Analysis.";
     }
 
     if (lowerQuery.includes('projects') || lowerQuery.includes('work') || lowerQuery.includes('portfolio')) {
-      return "I've worked on some really interesting projects! There's RetailFlow, which automated sales data processing and reduced manual work by 40%. Then there's the Border Crossing Dashboard that makes complex geospatial data interactive. And Alchemy Visual Editor, which is probably my most ambitious project - a 2D/3D design editor with real-time collaboration. Each one taught me something different about building scalable solutions.";
+      return "I've worked on three standout projects: (1) Salesforce CRM Performance Audit—audited reporting, fixed 12 misaligned fields, consolidated 7 legacy reports into one dashboard suite, documented data flow for governance. (2) Geospatial Operations Dashboard—interactive Tableau for border-crossing and regional patterns. (3) Multi-Site Reporting Platform—multi-tenant data platform with role-based access and KPI reporting across regions.";
     }
 
     if (lowerQuery.includes('education') || lowerQuery.includes('degree') || lowerQuery.includes('university')) {
-      return "I'm currently pursuing my M.S. in Business Analytics at Southern New Hampshire University with a 3.97 GPA. My undergraduate degree is in Civil Engineering from SRKR Engineering College. The engineering foundation taught me systematic problem-solving, while the business analytics program focuses on practical applications. I chose to transition because I was fascinated by how data can drive business decisions.";
+      return "M.S. Business Analytics from Southern New Hampshire University, GPA 4.0 (Dec 2024)—Charles and Barbara Bickford International Scholarship, Graduate Award for Academic Excellence. B.Tech Computer Science & Engineering from SRKR Engineering College, GPA 3.85 (Aug 2021)—State Government Merit Scholarship.";
     }
 
     if (lowerQuery.includes('certification') || lowerQuery.includes('certified')) {
-      return "I'm AWS Certified Cloud Practitioner, which has been really valuable for understanding cloud architecture and scalable data solutions. I've also completed several SQL and data analysis certifications that have helped me stay current with best practices in the field.";
+      return "I'm AWS Certified Cloud Practitioner. I've also completed Succeed in the Age of AI (Udemy) and Advanced Data Analysis (Udemy)—these help me stay current with cloud architecture and data analysis best practices.";
     }
 
     if (lowerQuery.includes('location') || lowerQuery.includes('where') || lowerQuery.includes('based')) {
-      return "I'm currently based in Boston, MA, but I'm open to relocating for the right opportunity. I've worked with teams across different time zones and understand the importance of clear communication in remote work environments.";
+      return "I'm based in Boston, MA, and open to relocating to Anaheim, CA. I've worked remotely with teams across time zones and understand clear communication is key.";
     }
 
     if (lowerQuery.includes('contact') || lowerQuery.includes('email') || lowerQuery.includes('reach')) {
-      return "You can reach me at swamysitharam.vanapalli@snhu.edu. I'm always excited to discuss new opportunities and how I can help solve data challenges!";
+      return "Reach me at ramvanapalli7@gmail.com or (603) 512-2174. I'm always excited to discuss opportunities and how I can help turn your operational data into decisions that stick!";
     }
 
     if (lowerQuery.includes('hello') || lowerQuery.includes('hi') || lowerQuery.includes('hey')) {
-      return "Hello! I'm RamBot, your Actionable Insights Engine. I'm here to help you understand Ram's technical expertise and projects. Feel free to ask me about specific technologies, projects, or his experience in data analytics!";
+      return "Hello! I'm RamBot, your Actionable Insights Engine. I can tell you about Ram's projects, BI & analytics skills, and experience in business performance analysis. What would you like to know?";
     }
 
     if (lowerQuery.includes('help') || lowerQuery.includes('what can you do')) {
-      return "I can tell you about Ram's projects, technical skills, work experience, and educational background. Try asking me about specific technologies like Python, SQL, Tableau, or projects like RetailFlow or the Border Crossing Dashboard. I can explain things in simple terms while highlighting the technical details!";
+      return "I can tell you about Ram's projects (Salesforce CRM Audit, Geospatial Dashboard, Multi-Site Platform), technical skills (Power BI, Tableau, SQL, Python, AWS), work experience, and education. Try asking about specific technologies or projects!";
     }
 
     // Default conversational response
-    return "That's an interesting question! I can help you understand Ram's technical background and projects. Try asking me about specific technologies, projects, or his experience. For example, you could ask about Python, Tableau, Salesforce, or any of his projects like RetailFlow or the Border Crossing Dashboard. What would you like to know more about?";
+    return "I can help with Ram's projects, skills, experience, and education. Try asking about Power BI, Tableau, Salesforce, the Geospatial Dashboard, or the Salesforce CRM audit. What would you like to know more about?";
   };
 
   const handleSend = async () => {

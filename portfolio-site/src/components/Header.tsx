@@ -95,7 +95,7 @@ const Header: React.FC = () => {
             </motion.a>
             <motion.a
               ref={socialMagneticRefs[2] as React.RefObject<HTMLAnchorElement>}
-              href="mailto:swamysitharam.vanapalli@snhu.edu"
+              href="mailto:ramvanapalli7@gmail.com"
               whileHover={{ scale: 1.2 }}
               className="text-slate-400 hover:text-white transition-colors duration-200 group"
             >
@@ -154,7 +154,7 @@ const Header: React.FC = () => {
                   <Linkedin size={20} />
                 </a>
                 <a
-                  href="mailto:swamysitharam.vanapalli@snhu.edu"
+                  href="mailto:ramvanapalli7@gmail.com"
                   className="text-slate-400 hover:text-white transition-colors duration-200"
                 >
                   <Mail size={20} />

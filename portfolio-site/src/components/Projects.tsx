@@ -15,37 +15,37 @@ const Projects: React.FC = () => {
 
   const projects = [
     {
-      title: 'Alchemy Editor: Real-Time 2D/3D Visual Editor with Collaborative Features',
-      description: 'The client lacked a high-performance, collaborative design platform with real-time editing and professional-grade features (like print-ready export and keyframe animation) needed to scale creative production across multiple teams.',
-      longDescription: 'Architected a real-time 2D/3D hybrid visual editor with collaborative Y.js/WebSocket syncing, advanced design tools, and a modular, high-performance architecture delivering 60 fps rendering at scale. Built with Next.js, TypeScript, and Three.js to create a professional-grade design platform comparable to Illustrator/Figma-level tools.',
-      technologies: ['Next.js', 'TypeScript', 'Three.js', 'Y.js', 'WebSockets'],
-      liveUrl: 'https://alchemy.admagic.com/',
-      githubUrl: null,
-      category: 'Web Development',
-      icon: Eye,
-      color: 'from-purple-500 to-pink-500'
-    },
-    {
-      title: 'Teanantship: Multi-Tenant Listing Platform with Scalable Architecture',
-      description: 'Organizations needed a scalable listing platform that could support multiple regional sites under one architecture, with user submissions, admin approval workflows, and role-based access control to manage content efficiently across different markets.',
-      longDescription: 'Developed a comprehensive multi-tenant listing platform using Next.js and Payload CMS with user submissions, admin approval workflows, role-based access, and reusable business-logic modules supporting multiple regional sites under one scalable architecture. The platform enables seamless content management and distribution across different markets while maintaining centralized control.',
-      technologies: ['Next.js', 'Payload CMS', 'TypeScript', 'Multi-Tenant Architecture'],
+      title: 'Salesforce CRM Performance Audit & Reporting Overhaul',
+      description: 'Audited a Salesforce reporting environment and uncovered critical data integrity issues—12 misaligned fields and 3 broken pipeline stages causing teams to work off bad numbers.',
+      longDescription: 'Rebuilt the data model, rewrote SOQL queries, and consolidated 7 legacy reports into one clean dashboard suite. Documented the full data flow as a governance handoff artifact to ensure maintainability and knowledge transfer.',
+      technologies: ['Salesforce', 'SOQL', 'Power BI', 'Data Governance', 'Data Modeling'],
       liveUrl: null,
       githubUrl: null,
-      category: 'Web Development',
-      icon: Zap,
-      color: 'from-green-500 to-teal-500'
+      category: 'Data Governance & BI',
+      icon: BarChart3,
+      color: 'from-blue-500 to-cyan-500'
     },
     {
-      title: 'Interactive Geospatial Tableau Dashboard: Seasonal Border-Crossing Analysis',
-      description: 'Leadership needed better insights into seasonal border-crossing trends and regional movement patterns to make informed operational decisions, but existing reports lacked interactive geospatial visualization capabilities.',
-      longDescription: 'Developed an Interactive Geospatial Tableau Dashboard enabling leadership to analyze seasonal border-crossing trends and uncover regional movement patterns for operational decision-making. The dashboard provides drill-down capabilities, interactive maps, and trend analysis to support strategic planning and resource allocation.',
+      title: 'Geospatial Operations Dashboard',
+      description: 'Built an interactive Tableau dashboard analyzing seasonal border-crossing and regional movement patterns used by leadership for operational forecasting and resource allocation decisions.',
+      longDescription: 'Developed an interactive geospatial Tableau dashboard with drill-down capabilities, seasonal trend analysis, and regional movement patterns. Enables leadership to make data-driven decisions for operational forecasting and resource allocation.',
       technologies: ['Tableau', 'SQL', 'Data Visualization', 'Geospatial Analysis'],
       liveUrl: null,
       githubUrl: 'https://github.com/RamVanapalli/Border-Crossing-Dashboard-Tableau-',
       category: 'Data Visualization',
-      icon: BarChart3,
-      color: 'from-blue-500 to-cyan-500'
+      icon: Eye,
+      color: 'from-purple-500 to-pink-500'
+    },
+    {
+      title: 'Multi-Site Reporting Platform',
+      description: 'Designed a multi-tenant data platform with role-based access, admin approval workflows, and shared business-logic modules supporting KPI reporting across multiple regional operations under one architecture.',
+      longDescription: 'Designed a comprehensive multi-tenant data platform with role-based access control, admin approval workflows, and shared business-logic modules. Supports KPI reporting across multiple regional operations under one scalable architecture.',
+      technologies: ['Multi-Tenant Architecture', 'Role-Based Access', 'KPI Reporting', 'Workflow Automation'],
+      liveUrl: null,
+      githubUrl: null,
+      category: 'Data Platform',
+      icon: Zap,
+      color: 'from-green-500 to-teal-500'
     }
   ];
 
@@ -88,7 +88,7 @@ const Projects: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            A showcase of my best work in data analytics, automation, and web development
+            KPI reporting, data governance, and operational analytics in action
           </motion.p>
         </motion.div>
 

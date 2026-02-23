@@ -5,59 +5,59 @@ import { Calendar, MapPin, Building, TrendingUp, Award } from 'lucide-react';
 const Experience: React.FC = () => {
   const experiences = [
     {
-      company: 'Ad Magic Inc.',
-      position: 'Jr. Data Scientist',
+      company: 'AdMagic Inc.',
+      position: 'Performance & BI Analyst',
       duration: 'Feb 2025 – Present',
-      location: 'Boston, MA',
-      type: 'Part-time',
+      location: 'Remote - NJ',
+      type: 'Full-time',
       icon: Building,
       color: 'from-blue-500 to-cyan-500',
       achievements: [
-        'Improved Salesforce–Tableau integration for performance tracking',
-        'Built 12+ reports uncovering 53% incomplete records',
-        'Automated alerts with Apex/Flows, cutting oversight by 40%',
-        'Enhanced data quality and reporting accuracy across departments',
-        'Active participant in Salesforce conferences and professional development'
+        'Own and maintain executive KPI dashboards in Power BI, pulling from Salesforce CRM and third-party data sources to give leadership a single source of truth on company performance',
+        'Piloting new KPI modules end-to-end—from scoping with business users to validating calculations with IT and running user acceptance testing before production launch',
+        'Tightened data pipeline accuracy by 30% and cut manual oversight by 40% by rewriting SQL logic and automating upstream workflows that were producing duplicate records',
+        'Documenting and maintaining data dictionaries and system flow maps as part of an ongoing data governance effort—making it easier for new analysts to onboard and for teams to trust their numbers',
+        'Running internal BI training sessions to raise analytical literacy across non-technical teams, reducing ad hoc reporting requests to the data team'
       ],
-      technologies: ['Salesforce', 'Tableau', 'Apex', 'SOQL', 'Data Integration']
+      technologies: ['Power BI', 'Salesforce', 'SQL', 'Data Governance', 'KPI Development']
     },
     {
       company: 'Amusement Park Investment LLC',
-      position: 'Marketing Data Analyst',
-      duration: 'Jan 2023 – Present',
+      position: 'Operations & Performance Analyst',
+      duration: 'Jun 2023 – Jan 2025',
       location: 'MA, USA',
-      type: 'Part-time',
+      type: 'Full-time',
       icon: TrendingUp,
       color: 'from-indigo-500 to-purple-500',
       achievements: [
-        'Analyzed marketing and operations data to identify trends that supported measurable improvements in customer engagement and revenue',
-        'Built automated Tableau dashboards, reducing manual reporting time by roughly 30–40% and improving KPI visibility',
-        'Used SQL and Python to clean, integrate, and model datasets, improving accuracy and speed of segmentation, forecasting, and performance analysis',
-        'Assessed campaign impact through pre/post analysis and A/B tests, helping improve ROI and promotional effectiveness',
-        'Identified behavioral and sales patterns that supported pricing, targeting, and promotional strategies, contributing to higher response rates',
-        'Developed foot-traffic and sales forecasts using statistical and time-series techniques to support staffing and inventory planning',
-        'Translated analytical insights into clear recommendations for marketing and operations teams'
+        'Built Power BI dashboards tracking attendance, revenue, and staffing KPIs in real time—reduced weekly reporting prep from ~8 hours to under 2',
+        'Dug into revenue and foot-traffic anomalies using SQL and Python; surfaced a scheduling inefficiency that was costing roughly 12% in avoidable labor overhead',
+        'Developed time-series forecasting models to project seasonal attendance and sales, directly informing staffing levels and inventory orders 4–6 weeks out',
+        'Maintained advanced Excel models for month-end close, budget variance tracking, and ad hoc scenario analysis requested by operations leadership',
+        'Ran A/B tests on promotional campaigns, translating results into plain-language briefs that helped the ops team make faster go/no-go decisions',
+        'Established a data quality review cadence that caught source errors before they hit leadership reports—cut dashboard correction incidents by roughly half'
       ],
-      technologies: ['SQL', 'Python', 'Tableau', 'Excel', 'Snowflake', 'AWS', 'A/B Testing', 'Segmentation', 'Forecasting', 'Reporting Automation']
+      technologies: ['Power BI', 'SQL', 'Python', 'Excel', 'Time-Series Forecasting', 'A/B Testing']
     },
     {
-      company: 'Tata Consultancy Services',
+      company: 'Tata Consultancy Services (TCS)',
       position: 'Jr. Data Analyst',
-      duration: 'Aug 2021 – Mar 2023',
+      duration: 'Jul 2021 – Apr 2023',
       location: 'Hyderabad, India',
       type: 'Full-time',
       icon: TrendingUp,
       color: 'from-purple-500 to-pink-500',
       achievements: [
-        'Designed Tableau dashboards reducing manual reporting by 30%',
-        'Built pipelines with Python/SQL/Snowflake for risk insights',
-        'Optimized Spark jobs for 30% faster processing',
-        'Delivered actionable insights to senior management'
+        'Designed Tableau dashboards for a financial risk client, flagging anomalies that previously required analysts to manually comb through weekly extracts—reduced manual reporting by 30%',
+        'Engineered ETL pipelines in Python, SQL, and PySpark on AWS S3 and Snowflake to deliver daily risk and fraud insights to finance teams with zero manual handoff',
+        'Identified processing bottlenecks in Spark jobs through performance profiling; optimizations cut job runtime by 30%, recovering roughly 2 hours per daily batch run',
+        'Automated five recurring reporting workflows, standardizing output formats and eliminating inconsistencies that were causing downstream reconciliation issues',
+        'Partnered with business stakeholders during UAT to verify KPI logic, catching calculation errors before sign-off on two major dashboard releases'
       ],
-      technologies: ['Python', 'SQL', 'Snowflake', 'Tableau', 'Apache Spark', 'Risk Analytics']
+      technologies: ['Tableau', 'Python', 'SQL', 'PySpark', 'Snowflake', 'AWS S3']
     },
     {
-      company: 'Tata Consultancy Services',
+      company: 'Tata Consultancy Services (TCS)',
       position: 'Data Analyst Intern',
       duration: 'Jan 2021 – Jun 2021',
       location: 'Hyderabad, India',
@@ -65,10 +65,9 @@ const Experience: React.FC = () => {
       icon: Award,
       color: 'from-green-500 to-teal-500',
       achievements: [
-        'Supported migration projects with SQL/Excel templates',
-        'Automated QA checks in Python, improving reporting accuracy',
-        'Gained hands-on experience with enterprise data systems',
-        'Contributed to data quality improvement initiatives'
+        'Validated master data accuracy across a system migration affecting 200K+ records—flagged 3,400 inconsistencies that were corrected before go-live',
+        'Designed Excel templates and SQL datasets that cut anomaly detection time by roughly 60% for the data quality review team',
+        'Wrote Python QA scripts to automate repetitive data checks, freeing senior analysts from manual validation on daily file deliveries'
       ],
       technologies: ['Python', 'SQL', 'Excel', 'Data Migration', 'QA Automation']
     }
@@ -77,19 +76,21 @@ const Experience: React.FC = () => {
   const education = [
     {
       institution: 'Southern New Hampshire University',
-      degree: 'M.S. in Business Analytics',
-      duration: '2023 – 2025',
+      degree: 'M.S. Business Analytics',
+      duration: 'Dec 2024',
       location: 'Manchester, NH',
-      gpa: '3.97',
+      gpa: '4.0',
+      honors: 'Charles and Barbara Bickford International Scholarship | Graduate Award for Academic Excellence',
       icon: Award,
       color: 'from-orange-500 to-red-500'
     },
     {
       institution: 'SRKR Engineering College',
-      degree: 'B.Tech in Civil Engineering',
-      duration: '2017 – 2021',
+      degree: 'B.Tech, Computer Science & Engineering',
+      duration: 'Aug 2021',
       location: 'Bhimavaram, India',
-      gpa: '3.6',
+      gpa: '3.85',
+      honors: 'State Government Merit Scholarship',
       icon: Building,
       color: 'from-yellow-500 to-orange-500'
     }
@@ -134,7 +135,7 @@ const Experience: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            My journey in data analytics and business intelligence
+            My journey in business analytics and BI
           </motion.p>
         </motion.div>
 
@@ -172,7 +173,7 @@ const Experience: React.FC = () => {
                         <div className="flex items-center space-x-3">
                           <div className="w-12 h-12 rounded-lg overflow-hidden bg-white p-1 flex items-center justify-center">
                             <img 
-                              src={`/images/${exp.company === 'Ad Magic Inc.' ? 'AdMagic Inc..png' : exp.company === 'Tata Consultancy Services' ? 'Tata Consultancy Services logo.png' : ''}`}
+                              src={`/images/${exp.company.startsWith('AdMagic') ? 'AdMagic Inc..png' : exp.company.startsWith('Tata Consultancy') ? 'Tata Consultancy Services logo.png' : ''}`}
                               alt={`${exp.company} logo`}
                               className="w-full h-full object-contain"
                             />
@@ -259,7 +260,7 @@ const Experience: React.FC = () => {
                     <div className="flex-1">
                       <h4 className="text-lg font-semibold text-white mb-1">{edu.degree}</h4>
                       <p className="text-cyan-400 font-medium mb-2">{edu.institution}</p>
-                      <div className="space-y-1 text-sm text-slate-400">
+                      <div className="space-y-1 text-sm text-slate-400 mb-2">
                         <div className="flex items-center space-x-2">
                           <Calendar size={14} />
                           <span>{edu.duration}</span>
@@ -273,6 +274,7 @@ const Experience: React.FC = () => {
                           <span>GPA: {edu.gpa}</span>
                         </div>
                       </div>
+                      <p className="text-slate-400 text-xs italic">{edu.honors}</p>
                     </div>
                   </div>
                 </motion.div>

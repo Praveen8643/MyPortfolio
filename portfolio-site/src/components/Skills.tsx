@@ -15,60 +15,65 @@ const Skills: React.FC = () => {
 
   const skillCategories = [
     {
-      title: 'Programming & Data Tools',
-      icon: Code,
+      title: 'BI & Visualization',
+      icon: BarChart3,
       color: 'from-blue-500 to-cyan-500',
       skills: [
-        { name: 'Python', level: 90, icon: Code },
-        { name: 'SQL', level: 95, icon: Code },
-        { name: 'R', level: 80, icon: TrendingUp },
-        { name: 'JavaScript', level: 75, icon: Code },
-        { name: 'Java', level: 70, icon: Code },
+        { name: 'Tableau', level: 95, icon: BarChart3 },
+        { name: 'Power BI', level: 95, icon: BarChart3 },
+        { name: 'KPI Development', level: 90, icon: BarChart3 },
+        { name: 'Data Visualization', level: 95, icon: BarChart3 },
+        { name: 'Executive Dashboarding', level: 90, icon: BarChart3 },
       ]
     },
     {
-      title: 'Visualization & BI',
-      icon: BarChart3,
+      title: 'Analysis',
+      icon: TrendingUp,
       color: 'from-purple-500 to-pink-500',
       skills: [
-        { name: 'Tableau', level: 95, icon: BarChart3 },
-        { name: 'Power BI', level: 85, icon: BarChart3 },
-        { name: 'Salesforce Lightning', level: 90, icon: BarChart3 },
-        { name: 'Excel', level: 95, icon: BarChart3 },
+        { name: 'Root Cause Analysis', level: 90, icon: TrendingUp },
+        { name: 'Operational Analysis', level: 90, icon: TrendingUp },
+        { name: 'Productivity Analysis', level: 85, icon: TrendingUp },
+        { name: 'Forecasting', level: 90, icon: TrendingUp },
+        { name: 'A/B Testing', level: 85, icon: TrendingUp },
+        { name: 'FP&A', level: 85, icon: TrendingUp },
       ]
     },
     {
-      title: 'Cloud & Databases',
-      icon: Cloud,
+      title: 'Data',
+      icon: Code,
       color: 'from-green-500 to-teal-500',
       skills: [
-        { name: 'AWS (S3, RDS, Lambda)', level: 85, icon: Cloud },
-        { name: 'Snowflake', level: 90, icon: Cloud },
-        { name: 'MySQL', level: 90, icon: Cloud },
-        { name: 'PostgreSQL', level: 85, icon: Cloud },
+        { name: 'SQL', level: 95, icon: Code },
+        { name: 'Python', level: 90, icon: Code },
+        { name: 'Advanced Excel (PivotTables, Power Query, Scenario Analysis)', level: 95, icon: Code },
+        { name: 'ETL', level: 90, icon: Code },
+        { name: 'Data Governance', level: 85, icon: Code },
+        { name: 'Data Quality', level: 90, icon: Code },
       ]
     },
     {
-      title: 'ML & Analytics',
-      icon: TrendingUp,
+      title: 'Platforms',
+      icon: Cloud,
       color: 'from-orange-500 to-red-500',
       skills: [
-        { name: 'Regression Analysis', level: 90, icon: TrendingUp },
-        { name: 'Time Series', level: 85, icon: TrendingUp },
-        { name: 'Clustering', level: 80, icon: TrendingUp },
-        { name: 'Classification', level: 85, icon: TrendingUp },
-        { name: 'Forecasting', level: 80, icon: TrendingUp },
+        { name: 'Salesforce', level: 90, icon: Cloud },
+        { name: 'Snowflake', level: 90, icon: Cloud },
+        { name: 'AWS (S3, RDS, Lambda)', level: 85, icon: Cloud },
+        { name: 'MySQL', level: 90, icon: Cloud },
+        { name: 'PostgreSQL', level: 85, icon: Cloud },
+        { name: 'GitHub', level: 85, icon: Cloud },
       ]
     },
     {
-      title: 'Automation & CRM',
+      title: 'Automation & Reporting',
       icon: Zap,
       color: 'from-yellow-500 to-orange-500',
       skills: [
-        { name: 'Apex', level: 85, icon: Code },
-        { name: 'Salesforce Flows', level: 90, icon: Zap },
-        { name: 'Data Pipelines', level: 85, icon: Zap },
-        { name: 'Reporting Automation', level: 90, icon: Zap },
+        { name: 'Data Pipelines', level: 90, icon: Zap },
+        { name: 'Reporting Automation', level: 95, icon: Zap },
+        { name: 'Time-Series Forecasting', level: 85, icon: Zap },
+        { name: 'Data Quality Review', level: 90, icon: Zap },
       ]
     }
   ];
@@ -76,7 +81,7 @@ const Skills: React.FC = () => {
   const certifications = [
     { name: 'Succeed in the Age of AI', issuer: 'Udemy' },
     { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services' },
-    { name: 'SQL for Data Analysis', issuer: 'Udemy' },
+    { name: 'Advanced Data Analysis', issuer: 'Udemy' },
   ];
 
   const containerVariants = {
@@ -118,7 +123,7 @@ const Skills: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            A comprehensive toolkit for modern data analytics and business intelligence
+            BI & Visualization · Analysis · Data · Platforms · Automation
           </motion.p>
         </motion.div>
 
@@ -151,7 +156,7 @@ const Skills: React.FC = () => {
                     <h3 className="text-xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">{category.title}</h3>
                   </div>
                   {/* AWS Certification Badge */}
-                  {category.title === 'Cloud & Databases' && (
+                  {category.title === 'Platforms' && (
                     <motion.div
                       initial={{ scale: 0 }}
                       whileInView={{ scale: 1 }}
@@ -175,11 +180,11 @@ const Skills: React.FC = () => {
                     return (
                       <div key={skill.name} className="space-y-2 group/skill">
                         <div className="flex items-center justify-between">
-                          <div className="flex items-center space-x-2">
-                            <SkillIcon size={16} className="text-slate-400 group-hover/skill:text-cyan-400 transition-colors duration-300" />
-                            <span className="text-slate-300 text-sm group-hover/skill:text-white transition-colors duration-300 font-mono">{skill.name}</span>
+                          <div className="flex items-center space-x-2 min-w-0">
+                            <SkillIcon size={16} className="text-slate-400 flex-shrink-0 group-hover/skill:text-cyan-400 transition-colors duration-300" />
+                            <span className="text-slate-300 text-sm group-hover/skill:text-white transition-colors duration-300 font-mono truncate">{skill.name}</span>
                           </div>
-                          <span className="text-slate-400 text-sm group-hover/skill:text-cyan-400 transition-colors duration-300 font-mono">{skill.level}%</span>
+                          <span className="text-slate-400 text-sm flex-shrink-0 ml-2 group-hover/skill:text-cyan-400 transition-colors duration-300 font-mono">{skill.level}%</span>
                         </div>
                         <div className="w-full bg-slate-700 rounded-full h-2 overflow-hidden">
                           <motion.div

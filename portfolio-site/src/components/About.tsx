@@ -43,7 +43,7 @@ const About: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            Full-stack developer meets data wizard—building solutions that actually work
+            Business analyst turning messy operational data into dashboards and decisions that stick
           </motion.p>
         </motion.div>
 
@@ -61,16 +61,17 @@ const About: React.FC = () => {
               {/* Hook */}
               <div className="space-y-4">
                 <h3 className="text-2xl font-semibold text-white">
-                  Full-Stack Data Engineer & Business Intelligence Specialist 🚀
+                  Business & Performance Analyst — KPI Reporting & Data Governance 🚀
                 </h3>
                 <p className="text-slate-300 leading-relaxed">
-                  I'm not just a data analyst—I'm a <span className="text-cyan-400 font-semibold">technical problem-solver</span> who builds 
-                  end-to-end solutions. From crafting Python scripts that automate workflows to designing cloud architectures 
-                  that scale, I turn business challenges into <span className="text-green-400 font-semibold">measurable wins</span>.
+                  I'm a business analyst with 5 years turning messy operational data into <span className="text-cyan-400 font-semibold">dashboards and decisions that stick</span>. 
+                  I've built KPI reporting systems in Tableau and Power BI across finance, operations, and customer analytics—
+                  cutting manual reporting by up to <span className="text-green-400 font-mono font-semibold">40%</span> and supporting teams that don't have time to dig through raw data themselves.
                 </p>
                 <p className="text-slate-300 leading-relaxed">
-                  Whether I'm building interactive Tableau dashboards, optimizing Spark jobs for <span className="text-green-400 font-mono font-semibold">30% faster</span> processing, 
-                  or creating Apex automation that cuts manual work by <span className="text-green-400 font-mono font-semibold">40%</span>—I thrive where <span className="text-cyan-400 font-semibold">technology meets business strategy</span>.
+                  I'm comfortable owning a project from <span className="text-cyan-400 font-semibold">data dictionary to executive presentation</span>. 
+                  Whether piloting new KPI modules end-to-end, tightening data pipeline accuracy by <span className="text-green-400 font-mono font-semibold">30%</span>, 
+                  or documenting data dictionaries for governance handoffs—I deliver <span className="text-green-400 font-semibold">measurable business impact</span>.
                 </p>
               </div>
 
@@ -115,8 +116,8 @@ const About: React.FC = () => {
                               Technical + Business Acumen
                             </h5>
                             <p className="text-slate-200 leading-relaxed group-hover:text-white transition-colors duration-300">
-                              I don't just code—I understand how technology drives business value. 
-                              <span className="font-semibold text-cyan-300">Found <span className="font-mono">53%</span> incomplete records costing revenue</span> and implemented solutions that directly impact the bottom line.
+                              I understand how technology drives business value. 
+                              <span className="font-semibold text-cyan-300">Tightened data pipeline accuracy by <span className="font-mono">30%</span> and cut manual oversight by 40%</span> by rewriting SQL logic and automating workflows—directly impacting the bottom line.
                             </p>
                           </div>
                         </div>
@@ -161,10 +162,10 @@ const About: React.FC = () => {
                           {/* Text content */}
                           <div className="flex-1 space-y-2">
                             <h5 className="text-lg font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-purple-400 group-hover:to-pink-400 group-hover:bg-clip-text transition-all duration-300">
-                              End-to-End Solutions
+                              Scoping to Production Launch
                             </h5>
                             <p className="text-slate-200 leading-relaxed group-hover:text-white transition-colors duration-300">
-                              From data extraction to cloud deployment to stakeholder presentations—I own the entire pipeline. 
+                              I pilot new KPI modules end-to-end—from scoping with business users to validating calculations with IT and running user acceptance testing before production launch. 
                               <span className="font-semibold text-purple-300">No handoffs, no gaps, just results.</span>
                             </p>
                           </div>
@@ -279,7 +280,7 @@ const About: React.FC = () => {
             className="text-center space-y-6"
           >
             {/* Actionable CTA */}
-            <h4 className="text-2xl font-semibold text-white">Ready to Build Something Amazing?</h4>
+            <h4 className="text-2xl font-semibold text-white">Ready to Turn Your Data Into Decisions?</h4>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <motion.a
                 href="#contact"
@@ -296,7 +297,7 @@ const About: React.FC = () => {
                 whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center justify-center px-8 py-4 glass border border-cyan-500/50 text-cyan-400 font-semibold rounded-lg hover:bg-cyan-500/10 transition-all duration-300"
               >
-                See My Technical Projects
+                See My Projects
               </motion.a>
             </div>
           </motion.div>

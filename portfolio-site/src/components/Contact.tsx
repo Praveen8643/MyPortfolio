@@ -64,14 +64,14 @@ const Contact: React.FC = () => {
     {
       icon: Mail,
       label: 'Email',
-      value: 'swamysitharam.vanapalli@snhu.edu',
-      link: 'mailto:swamysitharam.vanapalli@snhu.edu',
+      value: 'ramvanapalli7@gmail.com',
+      link: 'mailto:ramvanapalli7@gmail.com',
       color: 'from-blue-500 to-cyan-500'
     },
     {
       icon: MapPin,
       label: 'Location',
-      value: 'Boston, MA (Open to Relocate)',
+      value: 'Boston, MA — Open to Relocation to Anaheim, CA',
       link: null,
       color: 'from-purple-500 to-pink-500'
     }
@@ -137,7 +137,7 @@ const Contact: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            Ready to turn your data into actionable insights? Let's discuss how I can help your business grow.
+            Ready to turn your operational data into dashboards and decisions that stick? Let's connect.
           </motion.p>
         </motion.div>
 
@@ -153,8 +153,8 @@ const Contact: React.FC = () => {
             <div>
               <h3 className="text-2xl font-semibold text-white mb-6">Get In Touch</h3>
               <p className="text-slate-300 leading-relaxed mb-8">
-                I'm always excited to discuss new opportunities, collaborate on interesting projects, 
-                or just chat about data analytics and business intelligence. Feel free to reach out!
+                I'm always excited to discuss new opportunities, collaborate on KPI reporting and BI projects, 
+                or chat about data governance and operations analytics. Feel free to reach out!
               </p>
             </div>
 
