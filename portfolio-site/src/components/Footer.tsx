@@ -9,25 +9,19 @@ const Footer: React.FC = () => {
     {
       name: 'GitHub',
       icon: Github,
-      url: 'https://github.com/RamVanapalli',
+      url: 'https://github.com/Praveen8643',
       color: 'hover:text-gray-300'
     },
     {
       name: 'LinkedIn',
       icon: Linkedin,
-      url: 'https://linkedin.com/in/ramvanapalli',
+      url: 'https://linkedin.com/in/praveen-kumar-94a963229',
       color: 'hover:text-blue-400'
-    },
-    {
-      name: 'Instagram',
-      icon: Instagram,
-      url: 'https://www.instagram.com/ram_v._/',
-      color: 'hover:text-pink-400'
     },
     {
       name: 'Email',
       icon: Mail,
-      url: 'mailto:ramvanapalli7@gmail.com',
+      url: 'mailto:Praveenkumar16684@gmail.com',
       color: 'hover:text-cyan-400'
     }
   ];
@@ -59,12 +53,12 @@ const Footer: React.FC = () => {
             transition={{ duration: 0.6 }}
             className="space-y-4"
           >
-            <h3 className="text-2xl font-bold gradient-text">Swamy Sitha Ram Vanapalli</h3>
+            <h3 className="text-2xl font-bold gradient-text">Praveen Kumar Manne</h3>
             <p className="text-slate-300 leading-relaxed">
-              Business & Performance Analyst | BI Dashboarding | Data Governance
+              Senior Cloud / DevOps Engineer | Platform Engineering | SRE
             </p>
             <p className="text-slate-400 text-sm">
-              Turning messy operational data into dashboards and decisions that stick.
+              Architecting resilient cloud platforms and automating the future of infrastructure.
             </p>
           </motion.div>
 
@@ -103,12 +97,12 @@ const Footer: React.FC = () => {
             <h4 className="text-lg font-semibold text-white">Get In Touch</h4>
             <div className="space-y-2 text-slate-300">
               <p className="text-sm">
-                📧 <a href="mailto:ramvanapalli7@gmail.com" className="hover:text-cyan-400 transition-colors duration-200">
-                  ramvanapalli7@gmail.com
+                📧 <a href="mailto:Praveenkumar16684@gmail.com" className="hover:text-cyan-400 transition-colors duration-200">
+                  Praveenkumar16684@gmail.com
                 </a>
               </p>
               <p className="text-sm">
-                📍 Boston, MA — Open to Relocation to Anaheim, CA
+                📍 Chicago, Illinois
               </p>
             </div>
           </motion.div>
@@ -128,8 +122,8 @@ const Footer: React.FC = () => {
               <motion.a
                 key={social.name}
                 href={social.url}
-                target={social.name !== 'Email' ? '_blank' : undefined}
-                rel={social.name !== 'Email' ? 'noopener noreferrer' : undefined}
+                target="_blank"
+                rel="noopener noreferrer"
                 initial={{ opacity: 0, scale: 0 }}
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
@@ -154,7 +148,7 @@ const Footer: React.FC = () => {
           className="border-t border-slate-700 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0"
         >
           <div className="flex items-center space-x-2 text-slate-400 text-sm">
-            <span>© {currentYear} Swamy Sitha Ram Vanapalli. Made with</span>
+            <span>© {currentYear} Praveen Kumar Manne. Made with</span>
             <motion.span
               animate={{ scale: [1, 1.2, 1] }}
               transition={{ duration: 1, repeat: Infinity }}

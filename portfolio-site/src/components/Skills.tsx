@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code, BarChart3, Cloud, TrendingUp, Zap } from 'lucide-react';
+import { Code, Cloud, Terminal, ShieldCheck, Cpu, Zap, Database, Server, Globe, Activity } from 'lucide-react';
 import { useMagneticHover } from '../hooks/useMagneticHover';
 
 const Skills: React.FC = () => {
@@ -15,73 +15,70 @@ const Skills: React.FC = () => {
 
   const skillCategories = [
     {
-      title: 'BI & Visualization',
-      icon: BarChart3,
+      title: 'Cloud Platforms',
+      icon: Cloud,
       color: 'from-blue-500 to-cyan-500',
       skills: [
-        { name: 'Tableau', level: 95, icon: BarChart3 },
-        { name: 'Power BI', level: 95, icon: BarChart3 },
-        { name: 'KPI Development', level: 90, icon: BarChart3 },
-        { name: 'Data Visualization', level: 95, icon: BarChart3 },
-        { name: 'Executive Dashboarding', level: 90, icon: BarChart3 },
+        { name: 'AWS (EKS, Lambda, S3)', level: 95, icon: Cloud },
+        { name: 'Azure (AKS, DevOps)', level: 90, icon: Cloud },
+        { name: 'GCP (GKE, Compute)', level: 85, icon: Cloud },
+        { name: 'Rancher / Bare Metal', level: 90, icon: Server },
+        { name: 'Cloud Architecture', level: 95, icon: Globe },
       ]
     },
     {
-      title: 'Analysis',
-      icon: TrendingUp,
+      title: 'IaC & Automation',
+      icon: Cpu,
       color: 'from-purple-500 to-pink-500',
       skills: [
-        { name: 'Root Cause Analysis', level: 90, icon: TrendingUp },
-        { name: 'Operational Analysis', level: 90, icon: TrendingUp },
-        { name: 'Productivity Analysis', level: 85, icon: TrendingUp },
-        { name: 'Forecasting', level: 90, icon: TrendingUp },
-        { name: 'A/B Testing', level: 85, icon: TrendingUp },
-        { name: 'FP&A', level: 85, icon: TrendingUp },
+        { name: 'Terraform (SME)', level: 95, icon: Cpu },
+        { name: 'Ansible / Puppet', level: 85, icon: Cpu },
+        { name: 'Helm / K8s Operators', level: 90, icon: Cpu },
+        { name: 'CloudFormation / ARM', level: 85, icon: Cpu },
+        { name: 'Python / Bash Scripting', level: 90, icon: Terminal },
       ]
     },
     {
-      title: 'Data',
-      icon: Code,
-      color: 'from-green-500 to-teal-500',
-      skills: [
-        { name: 'SQL', level: 95, icon: Code },
-        { name: 'Python', level: 90, icon: Code },
-        { name: 'Advanced Excel (PivotTables, Power Query, Scenario Analysis)', level: 95, icon: Code },
-        { name: 'ETL', level: 90, icon: Code },
-        { name: 'Data Governance', level: 85, icon: Code },
-        { name: 'Data Quality', level: 90, icon: Code },
-      ]
-    },
-    {
-      title: 'Platforms',
-      icon: Cloud,
-      color: 'from-orange-500 to-red-500',
-      skills: [
-        { name: 'Salesforce', level: 90, icon: Cloud },
-        { name: 'Snowflake', level: 90, icon: Cloud },
-        { name: 'AWS (S3, RDS, Lambda)', level: 85, icon: Cloud },
-        { name: 'MySQL', level: 90, icon: Cloud },
-        { name: 'PostgreSQL', level: 85, icon: Cloud },
-        { name: 'GitHub', level: 85, icon: Cloud },
-      ]
-    },
-    {
-      title: 'Automation & Reporting',
+      title: 'CI/CD & DevSecOps',
       icon: Zap,
       color: 'from-yellow-500 to-orange-500',
       skills: [
-        { name: 'Data Pipelines', level: 90, icon: Zap },
-        { name: 'Reporting Automation', level: 95, icon: Zap },
-        { name: 'Time-Series Forecasting', level: 85, icon: Zap },
-        { name: 'Data Quality Review', level: 90, icon: Zap },
+        { name: 'Jenkins / GitLab CI', level: 95, icon: Zap },
+        { name: 'ArgoCD / GitOps', level: 90, icon: Zap },
+        { name: 'GitHub Actions', level: 90, icon: Zap },
+        { name: 'HashiCorp Vault', level: 95, icon: ShieldCheck },
+        { name: 'SonarQube / Security', level: 85, icon: ShieldCheck },
+      ]
+    },
+    {
+      title: 'Observability',
+      icon: ShieldCheck,
+      color: 'from-green-500 to-teal-500',
+      skills: [
+        { name: 'Prometheus / Grafana', level: 90, icon: Activity },
+        { name: 'ELK Stack', level: 85, icon: Database },
+        { name: 'Splunk / CloudWatch', level: 90, icon: Activity },
+        { name: 'New Relic / Dynatrace', level: 85, icon: Activity },
+        { name: 'SRE / Incident Mgt', level: 90, icon: ShieldCheck },
+      ]
+    },
+    {
+      title: 'Data & Middleware',
+      icon: Database,
+      color: 'from-orange-500 to-red-500',
+      skills: [
+        { name: 'PostgreSQL / MySQL', level: 90, icon: Database },
+        { name: 'Redis / MongoDB', level: 85, icon: Database },
+        { name: 'Apache Tomcat / JBoss', level: 90, icon: Server },
+        { name: 'Kafka / SNS / SQS', level: 80, icon: Zap },
       ]
     }
   ];
 
   const certifications = [
-    { name: 'Succeed in the Age of AI', issuer: 'Udemy' },
-    { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services' },
-    { name: 'Advanced Data Analysis', issuer: 'Udemy' },
+    { name: 'AWS Certified Solutions Architect', issuer: 'Amazon Web Services' },
+    { name: 'Certified Kubernetes Administrator', issuer: 'Cloud Native Computing Foundation' },
+    { name: 'HashiCorp Certified: Terraform Associate', issuer: 'HashiCorp' },
   ];
 
   const containerVariants = {
@@ -123,11 +120,10 @@ const Skills: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-slate-300 max-w-3xl mx-auto"
           >
-            BI & Visualization · Analysis · Data · Platforms · Automation
+            Cloud Platforms · IaC & Automation · CI/CD · Observability · SRE
           </motion.p>
         </motion.div>
 
-        {/* Skills Grid */}
         <motion.div
           initial="hidden"
           whileInView="visible"
@@ -145,7 +141,6 @@ const Skills: React.FC = () => {
                 whileHover={{ scale: 1.02, y: -5 }}
                 className="glass p-6 rounded-xl group hover:neon-glow transition-all duration-300 relative overflow-hidden"
               >
-                {/* Animated background gradient */}
                 <div className={`absolute inset-0 bg-gradient-to-r ${category.color} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
                 
                 <div className="flex items-center justify-between mb-4 relative z-10">
@@ -155,8 +150,7 @@ const Skills: React.FC = () => {
                     </div>
                     <h3 className="text-xl font-semibold text-white group-hover:text-transparent group-hover:bg-gradient-to-r group-hover:from-cyan-400 group-hover:to-teal-400 group-hover:bg-clip-text transition-all duration-300">{category.title}</h3>
                   </div>
-                  {/* AWS Certification Badge */}
-                  {category.title === 'Platforms' && (
+                  {category.title === 'Cloud Platforms' && (
                     <motion.div
                       initial={{ scale: 0 }}
                       whileInView={{ scale: 1 }}
@@ -164,19 +158,14 @@ const Skills: React.FC = () => {
                       transition={{ duration: 0.5, delay: 0.3 }}
                       className="flex items-center space-x-2 bg-gradient-to-r from-orange-500 to-yellow-500 px-2 py-1 rounded-full"
                     >
-                      <img 
-                        src="/images/aws-certified-cloud-practitioner.png" 
-                        alt="AWS Certified" 
-                        className="w-5 h-5 object-contain"
-                      />
-                      <span className="text-white text-xs font-medium">Certified</span>
+                      <span className="text-white text-[10px] font-bold tracking-tighter">AWS Certified</span>
                     </motion.div>
                   )}
                 </div>
                 
                 <div className="space-y-3 relative z-10">
                   {category.skills.map((skill, skillIndex) => {
-                    const SkillIcon = skill.icon;
+                    const SkillIcon = skill.icon || Code;
                     return (
                       <div key={skill.name} className="space-y-2 group/skill">
                         <div className="flex items-center justify-between">
@@ -204,7 +193,6 @@ const Skills: React.FC = () => {
           })}
         </motion.div>
 
-        {/* Certifications */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
